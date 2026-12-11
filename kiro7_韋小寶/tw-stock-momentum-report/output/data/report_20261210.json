@@ -2,128 +2,19 @@
   "scores": {
     "schema_version": "2.0",
     "trade_date": "2026-12-10",
-    "generated_at": "2026-12-10T09:34:02.766183+00:00",
+    "generated_at": "2026-12-11T03:06:02.939086+00:00",
     "data_status": "official_with_explicit_degradation",
     "warnings": [
-      "期間累計買超比例不是實際投信持股比例"
+      "期間累計買超比例不是實際投信持股比例",
+      "部分候選缺少技術資料，技術分0且信心度低"
     ],
     "counts": {
       "candidates": 8,
       "strong": 0,
       "watch": 0,
-      "technical_missing": 0
+      "technical_missing": 2
     },
     "records": [
-      {
-        "market": "TPEx",
-        "stock_code": "3105",
-        "stock_name": "穩懋",
-        "trade_date": "2026-12-10",
-        "investment_ratio_pct": "0.6857096209074528743173474127",
-        "positive_ratio_rank": 1,
-        "volume_lots": "39407.916",
-        "paid_in_capital_twd": 4239403840,
-        "sitc_buy_streak": 3,
-        "sitc_net_shares_3d_sum": 7010000,
-        "foreign_net_shares_3d_sum": -11784528,
-        "cumulative_buy_ratio_estimated_pct": "5.103528188529451348517908593",
-        "aggressive_passed": true,
-        "conservative_passed": true,
-        "technical": {
-          "trade_date": "2026-12-10",
-          "history_count": 120,
-          "close": "565.00",
-          "ma5": "562.80",
-          "ma10": "546.00",
-          "ma20": "500.075",
-          "ma5_up": false,
-          "ma10_up": true,
-          "ma20_up": true,
-          "bullish_alignment": true,
-          "close_above_ma5": true,
-          "close_above_ma10": true,
-          "close_above_ma20": true,
-          "red_candle": false,
-          "prior_20d_high": "612.00",
-          "distance_from_prior_20d_high_pct": "-7.679738562091503267973856209",
-          "close_breakout_prior_20d_high": false,
-          "volume_ratio_20d": "1.157064588679511195410263487",
-          "first_day_ignition": false,
-          "volume_surge_2x": false,
-          "long_upper_shadow": false,
-          "high_open_low_close": true,
-          "false_breakout": false,
-          "risk_flags": [
-            "高開走低"
-          ]
-        },
-        "technical_status": "actual",
-        "technical_error": null,
-        "sections": {
-          "investment_ratio": {
-            "score": 19,
-            "max": 25,
-            "status": "actual",
-            "reasons": [
-              "投本比0.6857096209074528743173474127%",
-              "全市場正投本比排名1"
-            ]
-          },
-          "sitc_continuity": {
-            "score": 16,
-            "max": 20,
-            "status": "actual",
-            "reasons": [
-              "連買3日",
-              "近3日3日買超",
-              "最新買盤未低於前兩日平均"
-            ]
-          },
-          "chip_position": {
-            "score": 11,
-            "max": 15,
-            "status": "estimated",
-            "reasons": [
-              "期間累計買超比例（估算）5.103528188529451348517908593%"
-            ]
-          },
-          "foreign_sync": {
-            "score": 0,
-            "max": 10,
-            "status": "actual",
-            "reasons": [
-              "法人分歧"
-            ]
-          },
-          "moving_averages": {
-            "score": 14,
-            "max": 15,
-            "status": "actual",
-            "reasons": [
-              "收盤站上多頭排列",
-              "MA10向上",
-              "MA20向上",
-              "站上MA5",
-              "站上MA10",
-              "站上MA20"
-            ]
-          },
-          "breakout_volume": {
-            "score": 1,
-            "max": 15,
-            "status": "actual",
-            "reasons": [
-              "量比介於0.8至2.5",
-              "高開走低-3分"
-            ]
-          }
-        },
-        "total_score": 61,
-        "rating": "條件不足",
-        "confidence": "中",
-        "confidence_reason": "期間累計買超比例為估算",
-        "trading_plan": null
-      },
       {
         "market": "TWSE",
         "stock_code": "2455",
@@ -136,7 +27,7 @@
         "sitc_buy_streak": 3,
         "sitc_net_shares_3d_sum": 1090000,
         "foreign_net_shares_3d_sum": -505408,
-        "cumulative_buy_ratio_estimated_pct": "3.276479939456457650103276791",
+        "cumulative_buy_ratio_estimated_pct": "3.103737372083794606349183548",
         "aggressive_passed": true,
         "conservative_passed": true,
         "technical": {
@@ -193,7 +84,7 @@
             "max": 15,
             "status": "estimated",
             "reasons": [
-              "期間累計買超比例（估算）3.276479939456457650103276791%"
+              "期間累計買超比例（估算）3.103737372083794606349183548%"
             ]
           },
           "foreign_sync": {
@@ -463,12 +354,12 @@
         "positive_ratio_rank": 8,
         "volume_lots": "13729.934",
         "paid_in_capital_twd": 4833910390,
-        "sitc_buy_streak": 1,
-        "sitc_net_shares_3d_sum": 1735801,
+        "sitc_buy_streak": 4,
+        "sitc_net_shares_3d_sum": 1832801,
         "foreign_net_shares_3d_sum": -537101,
-        "cumulative_buy_ratio_estimated_pct": "1.533362516469818134133843553",
+        "cumulative_buy_ratio_estimated_pct": "1.553429086218538693266922559",
         "aggressive_passed": true,
-        "conservative_passed": false,
+        "conservative_passed": true,
         "technical": {
           "trade_date": "2026-12-10",
           "history_count": 120,
@@ -508,12 +399,12 @@
             ]
           },
           "sitc_continuity": {
-            "score": 9,
+            "score": 16,
             "max": 20,
             "status": "actual",
             "reasons": [
-              "連買1日",
-              "近3日2日買超",
+              "連買4日",
+              "近3日3日買超",
               "最新買盤未低於前兩日平均"
             ]
           },
@@ -522,7 +413,7 @@
             "max": 15,
             "status": "estimated",
             "reasons": [
-              "期間累計買超比例（估算）1.533362516469818134133843553%"
+              "期間累計買超比例（估算）1.553429086218538693266922559%"
             ]
           },
           "foreign_sync": {
@@ -555,10 +446,87 @@
             ]
           }
         },
-        "total_score": 40,
+        "total_score": 47,
         "rating": "不列入",
         "confidence": "中",
         "confidence_reason": "期間累計買超比例為估算",
+        "trading_plan": null
+      },
+      {
+        "market": "TPEx",
+        "stock_code": "3105",
+        "stock_name": "穩懋",
+        "trade_date": "2026-12-10",
+        "investment_ratio_pct": "0.6857096209074528743173474127",
+        "positive_ratio_rank": 1,
+        "volume_lots": "39407.916",
+        "paid_in_capital_twd": 4239403840,
+        "sitc_buy_streak": 3,
+        "sitc_net_shares_3d_sum": 7010000,
+        "foreign_net_shares_3d_sum": -11784528,
+        "cumulative_buy_ratio_estimated_pct": "4.868117730440136601848244776",
+        "aggressive_passed": true,
+        "conservative_passed": true,
+        "technical": null,
+        "technical_status": "missing",
+        "technical_error": "invalid price: '除息'",
+        "sections": {
+          "investment_ratio": {
+            "score": 19,
+            "max": 25,
+            "status": "actual",
+            "reasons": [
+              "投本比0.6857096209074528743173474127%",
+              "全市場正投本比排名1"
+            ]
+          },
+          "sitc_continuity": {
+            "score": 16,
+            "max": 20,
+            "status": "actual",
+            "reasons": [
+              "連買3日",
+              "近3日3日買超",
+              "最新買盤未低於前兩日平均"
+            ]
+          },
+          "chip_position": {
+            "score": 11,
+            "max": 15,
+            "status": "estimated",
+            "reasons": [
+              "期間累計買超比例（估算）4.868117730440136601848244776%"
+            ]
+          },
+          "foreign_sync": {
+            "score": 0,
+            "max": 10,
+            "status": "actual",
+            "reasons": [
+              "法人分歧"
+            ]
+          },
+          "moving_averages": {
+            "score": 0,
+            "max": 15,
+            "status": "missing",
+            "reasons": [
+              "technical data missing"
+            ]
+          },
+          "breakout_volume": {
+            "score": 0,
+            "max": 15,
+            "status": "missing",
+            "reasons": [
+              "technical data missing"
+            ]
+          }
+        },
+        "total_score": 46,
+        "rating": "不列入",
+        "confidence": "低",
+        "confidence_reason": "技術資料缺失；不產生交易計畫",
         "trading_plan": null
       },
       {
@@ -685,37 +653,9 @@
         "cumulative_buy_ratio_estimated_pct": "1.590858871754353200961609126",
         "aggressive_passed": true,
         "conservative_passed": true,
-        "technical": {
-          "trade_date": "2026-12-10",
-          "history_count": 120,
-          "close": "329.50",
-          "ma5": "327.00",
-          "ma10": "332.10",
-          "ma20": "401.825",
-          "ma5_up": false,
-          "ma10_up": false,
-          "ma20_up": false,
-          "bullish_alignment": false,
-          "close_above_ma5": true,
-          "close_above_ma10": false,
-          "close_above_ma20": false,
-          "red_candle": false,
-          "prior_20d_high": "588.00",
-          "distance_from_prior_20d_high_pct": "-43.96258503401360544217687075",
-          "close_breakout_prior_20d_high": false,
-          "volume_ratio_20d": "2.332661999296697675905501742",
-          "first_day_ignition": false,
-          "volume_surge_2x": true,
-          "long_upper_shadow": false,
-          "high_open_low_close": true,
-          "false_breakout": false,
-          "risk_flags": [
-            "高開走低",
-            "收盤跌破MA10"
-          ]
-        },
-        "technical_status": "actual",
-        "technical_error": null,
+        "technical": null,
+        "technical_status": "missing",
+        "technical_error": "invalid price: '除息'",
         "sections": {
           "investment_ratio": {
             "score": 10,
@@ -752,27 +692,26 @@
             ]
           },
           "moving_averages": {
-            "score": 2,
+            "score": 0,
             "max": 15,
-            "status": "actual",
+            "status": "missing",
             "reasons": [
-              "站上MA5"
+              "technical data missing"
             ]
           },
           "breakout_volume": {
-            "score": 1,
+            "score": 0,
             "max": 15,
-            "status": "actual",
+            "status": "missing",
             "reasons": [
-              "量比介於0.8至2.5",
-              "高開走低-3分"
+              "technical data missing"
             ]
           }
         },
-        "total_score": 32,
+        "total_score": 29,
         "rating": "不列入",
-        "confidence": "中",
-        "confidence_reason": "期間累計買超比例為估算",
+        "confidence": "低",
+        "confidence_reason": "技術資料缺失；不產生交易計畫",
         "trading_plan": null
       },
       {
@@ -887,2195 +826,29 @@
     "schema_version": "1.1",
     "trade_date": "2026-12-10",
     "requested_trading_days": 120,
-    "generated_at": "2026-12-10T09:34:02.129797+00:00",
+    "generated_at": "2026-12-11T03:06:02.804100+00:00",
     "requested_count": 8,
-    "completed_count": 8,
-    "failed_count": 0,
-    "warnings": [],
-    "failures": [],
-    "records": [
+    "completed_count": 6,
+    "failed_count": 2,
+    "warnings": [
+      "TPEx 3105: invalid price: '除息'",
+      "TPEx 4979: invalid price: '除息'"
+    ],
+    "failures": [
       {
         "market": "TPEx",
         "stock_code": "3105",
         "stock_name": "穩懋",
-        "trade_date": "2026-12-10",
-        "history_count": 120,
-        "ohlcv_history": [
-          {
-            "trade_date": "2026-06-15",
-            "open": "524.00",
-            "high": "528.00",
-            "low": "499.50",
-            "close": "511.00",
-            "change": "6.00",
-            "volume_shares": 23767000
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "515.00",
-            "high": "525.00",
-            "low": "493.00",
-            "close": "493.00",
-            "change": "-18.00",
-            "volume_shares": 21685000
-          },
-          {
-            "trade_date": "2026-06-17",
-            "open": "488.00",
-            "high": "520.00",
-            "low": "481.00",
-            "close": "519.00",
-            "change": "26.00",
-            "volume_shares": 22465000
-          },
-          {
-            "trade_date": "2026-06-18",
-            "open": "522.00",
-            "high": "557.00",
-            "low": "521.00",
-            "close": "528.00",
-            "change": "9.00",
-            "volume_shares": 40126000
-          },
-          {
-            "trade_date": "2026-06-22",
-            "open": "545.00",
-            "high": "550.00",
-            "low": "522.00",
-            "close": "541.00",
-            "change": "13.00",
-            "volume_shares": 28073000
-          },
-          {
-            "trade_date": "2026-06-23",
-            "open": "531.00",
-            "high": "573.00",
-            "low": "522.00",
-            "close": "522.00",
-            "change": "-19.00",
-            "volume_shares": 41748000
-          },
-          {
-            "trade_date": "2026-06-24",
-            "open": "516.00",
-            "high": "516.00",
-            "low": "472.00",
-            "close": "478.00",
-            "change": "-44.00",
-            "volume_shares": 38526000
-          },
-          {
-            "trade_date": "2026-06-25",
-            "open": "486.50",
-            "high": "486.50",
-            "low": "458.00",
-            "close": "463.00",
-            "change": "-15.00",
-            "volume_shares": 21420000
-          },
-          {
-            "trade_date": "2026-06-26",
-            "open": "458.00",
-            "high": "463.50",
-            "low": "421.00",
-            "close": "424.00",
-            "change": "-39.00",
-            "volume_shares": 33904000
-          },
-          {
-            "trade_date": "2026-06-29",
-            "open": "416.00",
-            "high": "427.50",
-            "low": "399.00",
-            "close": "412.00",
-            "change": "-12.00",
-            "volume_shares": 25732000
-          },
-          {
-            "trade_date": "2026-06-30",
-            "open": "423.00",
-            "high": "434.50",
-            "low": "412.50",
-            "close": "426.00",
-            "change": "14.00",
-            "volume_shares": 18517000
-          },
-          {
-            "trade_date": "2026-07-01",
-            "open": "436.00",
-            "high": "439.50",
-            "low": "415.50",
-            "close": "417.50",
-            "change": "-8.50",
-            "volume_shares": 16197000
-          },
-          {
-            "trade_date": "2026-07-02",
-            "open": "404.00",
-            "high": "411.00",
-            "low": "399.50",
-            "close": "411.00",
-            "change": "-6.50",
-            "volume_shares": 12888000
-          },
-          {
-            "trade_date": "2026-07-03",
-            "open": "408.00",
-            "high": "422.00",
-            "low": "400.50",
-            "close": "411.00",
-            "change": "0.00",
-            "volume_shares": 17409000
-          },
-          {
-            "trade_date": "2026-07-06",
-            "open": "422.00",
-            "high": "435.50",
-            "low": "407.00",
-            "close": "421.00",
-            "change": "10.00",
-            "volume_shares": 17274000
-          },
-          {
-            "trade_date": "2026-07-07",
-            "open": "424.00",
-            "high": "447.50",
-            "low": "400.50",
-            "close": "409.50",
-            "change": "-11.50",
-            "volume_shares": 35377000
-          },
-          {
-            "trade_date": "2026-07-08",
-            "open": "411.00",
-            "high": "421.50",
-            "low": "400.00",
-            "close": "413.50",
-            "change": "4.00",
-            "volume_shares": 16652000
-          },
-          {
-            "trade_date": "2026-07-09",
-            "open": "418.00",
-            "high": "427.00",
-            "low": "405.50",
-            "close": "406.00",
-            "change": "-7.50",
-            "volume_shares": 13207000
-          },
-          {
-            "trade_date": "2026-07-13",
-            "open": "412.00",
-            "high": "418.00",
-            "low": "400.50",
-            "close": "403.00",
-            "change": "-3.00",
-            "volume_shares": 13035000
-          },
-          {
-            "trade_date": "2026-07-14",
-            "open": "401.00",
-            "high": "404.50",
-            "low": "363.00",
-            "close": "378.50",
-            "change": "-24.50",
-            "volume_shares": 22302000
-          },
-          {
-            "trade_date": "2026-07-15",
-            "open": "387.00",
-            "high": "394.00",
-            "low": "379.00",
-            "close": "386.00",
-            "change": "7.50",
-            "volume_shares": 14873000
-          },
-          {
-            "trade_date": "2026-07-16",
-            "open": "380.50",
-            "high": "381.00",
-            "low": "364.50",
-            "close": "369.00",
-            "change": "-17.00",
-            "volume_shares": 11076000
-          },
-          {
-            "trade_date": "2026-07-17",
-            "open": "344.50",
-            "high": "350.00",
-            "low": "332.50",
-            "close": "332.50",
-            "change": "-36.50",
-            "volume_shares": 13974000
-          },
-          {
-            "trade_date": "2026-07-20",
-            "open": "325.50",
-            "high": "336.00",
-            "low": "302.50",
-            "close": "313.50",
-            "change": "-19.00",
-            "volume_shares": 19713000
-          },
-          {
-            "trade_date": "2026-07-21",
-            "open": "322.00",
-            "high": "340.00",
-            "low": "319.50",
-            "close": "339.50",
-            "change": "26.00",
-            "volume_shares": 11352000
-          },
-          {
-            "trade_date": "2026-07-22",
-            "open": "360.00",
-            "high": "373.00",
-            "low": "356.00",
-            "close": "359.00",
-            "change": "19.50",
-            "volume_shares": 15464000
-          },
-          {
-            "trade_date": "2026-07-23",
-            "open": "361.50",
-            "high": "385.00",
-            "low": "354.00",
-            "close": "364.50",
-            "change": "5.50",
-            "volume_shares": 22171000
-          },
-          {
-            "trade_date": "2026-07-24",
-            "open": "354.00",
-            "high": "371.50",
-            "low": "337.50",
-            "close": "341.50",
-            "change": "-23.00",
-            "volume_shares": 20818000
-          },
-          {
-            "trade_date": "2026-07-27",
-            "open": "313.50",
-            "high": "368.00",
-            "low": "307.50",
-            "close": "355.00",
-            "change": "13.50",
-            "volume_shares": 37398000
-          },
-          {
-            "trade_date": "2026-07-28",
-            "open": "336.00",
-            "high": "349.50",
-            "low": "322.50",
-            "close": "323.00",
-            "change": "-32.00",
-            "volume_shares": 23506000
-          },
-          {
-            "trade_date": "2026-07-29",
-            "open": "326.50",
-            "high": "333.00",
-            "low": "291.00",
-            "close": "291.00",
-            "change": "-32.00",
-            "volume_shares": 28296000
-          },
-          {
-            "trade_date": "2026-07-30",
-            "open": "276.50",
-            "high": "301.00",
-            "low": "262.00",
-            "close": "268.00",
-            "change": "-23.00",
-            "volume_shares": 25773000
-          },
-          {
-            "trade_date": "2026-07-31",
-            "open": "294.00",
-            "high": "294.50",
-            "low": "280.00",
-            "close": "294.50",
-            "change": "26.50",
-            "volume_shares": 14988000
-          },
-          {
-            "trade_date": "2026-08-03",
-            "open": "298.50",
-            "high": "320.50",
-            "low": "298.50",
-            "close": "311.00",
-            "change": "16.50",
-            "volume_shares": 18433000
-          },
-          {
-            "trade_date": "2026-08-04",
-            "open": "320.00",
-            "high": "342.00",
-            "low": "313.50",
-            "close": "342.00",
-            "change": "31.00",
-            "volume_shares": 19016000
-          },
-          {
-            "trade_date": "2026-08-05",
-            "open": "376.00",
-            "high": "376.00",
-            "low": "376.00",
-            "close": "376.00",
-            "change": "34.00",
-            "volume_shares": 2863000
-          },
-          {
-            "trade_date": "2026-08-06",
-            "open": "378.00",
-            "high": "394.00",
-            "low": "365.50",
-            "close": "382.00",
-            "change": "6.00",
-            "volume_shares": 41008000
-          },
-          {
-            "trade_date": "2026-08-07",
-            "open": "384.50",
-            "high": "394.50",
-            "low": "359.50",
-            "close": "366.00",
-            "change": "-16.00",
-            "volume_shares": 23873000
-          },
-          {
-            "trade_date": "2026-08-10",
-            "open": "379.00",
-            "high": "401.00",
-            "low": "374.00",
-            "close": "385.50",
-            "change": "19.50",
-            "volume_shares": 25703000
-          },
-          {
-            "trade_date": "2026-08-11",
-            "open": "377.50",
-            "high": "382.50",
-            "low": "361.50",
-            "close": "371.00",
-            "change": "-14.50",
-            "volume_shares": 16830000
-          },
-          {
-            "trade_date": "2026-08-12",
-            "open": "372.00",
-            "high": "408.00",
-            "low": "370.50",
-            "close": "400.00",
-            "change": "29.00",
-            "volume_shares": 30376000
-          },
-          {
-            "trade_date": "2026-08-13",
-            "open": "406.50",
-            "high": "417.50",
-            "low": "383.00",
-            "close": "387.00",
-            "change": "-13.00",
-            "volume_shares": 39600000
-          },
-          {
-            "trade_date": "2026-08-14",
-            "open": "389.00",
-            "high": "389.50",
-            "low": "375.00",
-            "close": "378.00",
-            "change": "-9.00",
-            "volume_shares": 15210000
-          },
-          {
-            "trade_date": "2026-08-17",
-            "open": "391.00",
-            "high": "404.50",
-            "low": "388.50",
-            "close": "398.00",
-            "change": "20.00",
-            "volume_shares": 25290000
-          },
-          {
-            "trade_date": "2026-08-18",
-            "open": "400.00",
-            "high": "406.00",
-            "low": "373.50",
-            "close": "374.50",
-            "change": "-23.50",
-            "volume_shares": 28852000
-          },
-          {
-            "trade_date": "2026-08-19",
-            "open": "353.50",
-            "high": "374.00",
-            "low": "351.00",
-            "close": "363.50",
-            "change": "-11.00",
-            "volume_shares": 17947000
-          },
-          {
-            "trade_date": "2026-08-20",
-            "open": "370.00",
-            "high": "379.00",
-            "low": "359.50",
-            "close": "379.00",
-            "change": "15.50",
-            "volume_shares": 15797000
-          },
-          {
-            "trade_date": "2026-08-21",
-            "open": "377.00",
-            "high": "385.50",
-            "low": "365.50",
-            "close": "373.00",
-            "change": "-6.00",
-            "volume_shares": 22049000
-          },
-          {
-            "trade_date": "2026-08-24",
-            "open": "370.50",
-            "high": "372.50",
-            "low": "355.00",
-            "close": "355.00",
-            "change": "-18.00",
-            "volume_shares": 12164000
-          },
-          {
-            "trade_date": "2026-08-25",
-            "open": "350.50",
-            "high": "381.50",
-            "low": "349.50",
-            "close": "379.00",
-            "change": "24.00",
-            "volume_shares": 16442000
-          },
-          {
-            "trade_date": "2026-08-26",
-            "open": "378.00",
-            "high": "405.00",
-            "low": "374.00",
-            "close": "405.00",
-            "change": "26.00",
-            "volume_shares": 32599000
-          },
-          {
-            "trade_date": "2026-08-27",
-            "open": "413.00",
-            "high": "445.50",
-            "low": "412.00",
-            "close": "445.50",
-            "change": "40.50",
-            "volume_shares": 37532000
-          },
-          {
-            "trade_date": "2026-08-28",
-            "open": "449.50",
-            "high": "461.50",
-            "low": "434.50",
-            "close": "439.00",
-            "change": "-6.50",
-            "volume_shares": 49191000
-          },
-          {
-            "trade_date": "2026-08-31",
-            "open": "434.50",
-            "high": "471.00",
-            "low": "425.00",
-            "close": "447.50",
-            "change": "8.50",
-            "volume_shares": 51771000
-          },
-          {
-            "trade_date": "2026-09-01",
-            "open": "448.50",
-            "high": "492.00",
-            "low": "444.00",
-            "close": "492.00",
-            "change": "44.50",
-            "volume_shares": 56845000
-          },
-          {
-            "trade_date": "2026-09-02",
-            "open": "484.00",
-            "high": "492.00",
-            "low": "468.00",
-            "close": "469.50",
-            "change": "-22.50",
-            "volume_shares": 41974000
-          },
-          {
-            "trade_date": "2026-09-03",
-            "open": "478.00",
-            "high": "490.00",
-            "low": "440.00",
-            "close": "446.50",
-            "change": "-23.00",
-            "volume_shares": 41028000
-          },
-          {
-            "trade_date": "2026-09-04",
-            "open": "465.00",
-            "high": "465.00",
-            "low": "438.50",
-            "close": "449.50",
-            "change": "3.00",
-            "volume_shares": 24241000
-          },
-          {
-            "trade_date": "2026-09-07",
-            "open": "453.50",
-            "high": "463.00",
-            "low": "446.50",
-            "close": "450.50",
-            "change": "1.00",
-            "volume_shares": 19649000
-          },
-          {
-            "trade_date": "2026-09-08",
-            "open": "457.00",
-            "high": "458.00",
-            "low": "440.00",
-            "close": "441.50",
-            "change": "-9.00",
-            "volume_shares": 17327000
-          },
-          {
-            "trade_date": "2026-09-09",
-            "open": "462.00",
-            "high": "478.00",
-            "low": "457.50",
-            "close": "464.00",
-            "change": "22.50",
-            "volume_shares": 36407000
-          },
-          {
-            "trade_date": "2026-09-10",
-            "open": "462.50",
-            "high": "465.00",
-            "low": "452.00",
-            "close": "461.50",
-            "change": "-2.50",
-            "volume_shares": 15187000
-          },
-          {
-            "trade_date": "2026-09-11",
-            "open": "449.50",
-            "high": "450.00",
-            "low": "435.00",
-            "close": "437.50",
-            "change": "-24.00",
-            "volume_shares": 14614000
-          },
-          {
-            "trade_date": "2026-09-14",
-            "open": "423.00",
-            "high": "451.00",
-            "low": "420.00",
-            "close": "444.00",
-            "change": "6.50",
-            "volume_shares": 13607000
-          },
-          {
-            "trade_date": "2026-09-15",
-            "open": "447.50",
-            "high": "476.00",
-            "low": "445.50",
-            "close": "454.00",
-            "change": "10.00",
-            "volume_shares": 35942000
-          },
-          {
-            "trade_date": "2026-09-16",
-            "open": "469.00",
-            "high": "473.00",
-            "low": "454.00",
-            "close": "472.50",
-            "change": "18.50",
-            "volume_shares": 29235000
-          },
-          {
-            "trade_date": "2026-09-17",
-            "open": "482.00",
-            "high": "507.00",
-            "low": "469.00",
-            "close": "471.00",
-            "change": "-1.50",
-            "volume_shares": 47614000
-          },
-          {
-            "trade_date": "2026-09-18",
-            "open": "487.50",
-            "high": "502.00",
-            "low": "467.00",
-            "close": "500.00",
-            "change": "29.00",
-            "volume_shares": 44393000
-          },
-          {
-            "trade_date": "2026-09-21",
-            "open": "497.00",
-            "high": "504.00",
-            "low": "486.00",
-            "close": "490.50",
-            "change": "-9.50",
-            "volume_shares": 23656000
-          },
-          {
-            "trade_date": "2026-09-22",
-            "open": "501.00",
-            "high": "515.00",
-            "low": "489.00",
-            "close": "501.00",
-            "change": "10.50",
-            "volume_shares": 33955000
-          },
-          {
-            "trade_date": "2026-09-23",
-            "open": "507.00",
-            "high": "518.00",
-            "low": "486.50",
-            "close": "497.00",
-            "change": "-4.00",
-            "volume_shares": 27447000
-          },
-          {
-            "trade_date": "2026-09-24",
-            "open": "495.50",
-            "high": "506.00",
-            "low": "482.00",
-            "close": "502.00",
-            "change": "5.00",
-            "volume_shares": 21692000
-          },
-          {
-            "trade_date": "2026-09-29",
-            "open": "496.50",
-            "high": "498.50",
-            "low": "484.50",
-            "close": "493.00",
-            "change": "-9.00",
-            "volume_shares": 15338000
-          },
-          {
-            "trade_date": "2026-10-01",
-            "open": "546.00",
-            "high": "546.00",
-            "low": "529.00",
-            "close": "538.00",
-            "change": "-4.00",
-            "volume_shares": 26938000
-          },
-          {
-            "trade_date": "2026-10-02",
-            "open": "574.00",
-            "high": "591.00",
-            "low": "572.00",
-            "close": "591.00",
-            "change": "53.00",
-            "volume_shares": 28498000
-          },
-          {
-            "trade_date": "2026-10-05",
-            "open": "614.00",
-            "high": "630.00",
-            "low": "604.00",
-            "close": "615.00",
-            "change": "24.00",
-            "volume_shares": 48128000
-          },
-          {
-            "trade_date": "2026-10-06",
-            "open": "615.00",
-            "high": "623.00",
-            "low": "588.00",
-            "close": "592.00",
-            "change": "-23.00",
-            "volume_shares": 19732000
-          },
-          {
-            "trade_date": "2026-10-07",
-            "open": "589.00",
-            "high": "613.00",
-            "low": "582.00",
-            "close": "588.00",
-            "change": "-4.00",
-            "volume_shares": 22680000
-          },
-          {
-            "trade_date": "2026-10-08",
-            "open": "578.00",
-            "high": "592.00",
-            "low": "566.00",
-            "close": "581.00",
-            "change": "-7.00",
-            "volume_shares": 16489000
-          },
-          {
-            "trade_date": "2026-10-12",
-            "open": "582.00",
-            "high": "604.00",
-            "low": "573.00",
-            "close": "580.00",
-            "change": "-1.00",
-            "volume_shares": 18894000
-          },
-          {
-            "trade_date": "2026-10-13",
-            "open": "564.00",
-            "high": "565.00",
-            "low": "522.00",
-            "close": "556.00",
-            "change": "-24.00",
-            "volume_shares": 25715000
-          },
-          {
-            "trade_date": "2026-10-14",
-            "open": "559.00",
-            "high": "570.00",
-            "low": "552.00",
-            "close": "557.00",
-            "change": "1.00",
-            "volume_shares": 11923000
-          },
-          {
-            "trade_date": "2026-10-15",
-            "open": "520.00",
-            "high": "526.00",
-            "low": "502.00",
-            "close": "502.00",
-            "change": "-55.00",
-            "volume_shares": 16742000
-          },
-          {
-            "trade_date": "2026-10-16",
-            "open": "510.00",
-            "high": "510.00",
-            "low": "491.00",
-            "close": "501.00",
-            "change": "-1.00",
-            "volume_shares": 12845000
-          },
-          {
-            "trade_date": "2026-10-19",
-            "open": "491.00",
-            "high": "491.00",
-            "low": "454.00",
-            "close": "482.00",
-            "change": "-19.00",
-            "volume_shares": 24203000
-          },
-          {
-            "trade_date": "2026-10-20",
-            "open": "482.00",
-            "high": "517.00",
-            "low": "470.00",
-            "close": "475.00",
-            "change": "-7.00",
-            "volume_shares": 25520000
-          },
-          {
-            "trade_date": "2026-10-21",
-            "open": "499.50",
-            "high": "522.00",
-            "low": "495.50",
-            "close": "512.00",
-            "change": "37.00",
-            "volume_shares": 20408000
-          },
-          {
-            "trade_date": "2026-10-22",
-            "open": "517.00",
-            "high": "526.00",
-            "low": "482.00",
-            "close": "486.00",
-            "change": "-26.00",
-            "volume_shares": 24584000
-          },
-          {
-            "trade_date": "2026-10-27",
-            "open": "510.00",
-            "high": "510.00",
-            "low": "479.00",
-            "close": "491.00",
-            "change": "5.00",
-            "volume_shares": 13689000
-          },
-          {
-            "trade_date": "2026-10-28",
-            "open": "523.00",
-            "high": "540.00",
-            "low": "522.00",
-            "close": "540.00",
-            "change": "49.00",
-            "volume_shares": 17231000
-          },
-          {
-            "trade_date": "2026-10-29",
-            "open": "594.00",
-            "high": "594.00",
-            "low": "584.00",
-            "close": "594.00",
-            "change": "54.00",
-            "volume_shares": 58591000
-          },
-          {
-            "trade_date": "2026-11-02",
-            "open": "558.00",
-            "high": "596.00",
-            "low": "550.00",
-            "close": "588.00",
-            "change": "10.00",
-            "volume_shares": 29961000
-          },
-          {
-            "trade_date": "2026-11-03",
-            "open": "555.00",
-            "high": "564.00",
-            "low": "530.00",
-            "close": "530.00",
-            "change": "-58.00",
-            "volume_shares": 24060000
-          },
-          {
-            "trade_date": "2026-11-04",
-            "open": "525.00",
-            "high": "525.00",
-            "low": "477.00",
-            "close": "501.00",
-            "change": "-29.00",
-            "volume_shares": 32445000
-          },
-          {
-            "trade_date": "2026-11-05",
-            "open": "468.50",
-            "high": "487.00",
-            "low": "451.00",
-            "close": "451.00",
-            "change": "-50.00",
-            "volume_shares": 24515000
-          },
-          {
-            "trade_date": "2026-11-06",
-            "open": "406.00",
-            "high": "417.00",
-            "low": "406.00",
-            "close": "406.00",
-            "change": "-45.00",
-            "volume_shares": 14814000
-          },
-          {
-            "trade_date": "2026-11-09",
-            "open": "412.00",
-            "high": "446.50",
-            "low": "403.50",
-            "close": "446.50",
-            "change": "40.50",
-            "volume_shares": 14024000
-          },
-          {
-            "trade_date": "2026-11-10",
-            "open": "482.50",
-            "high": "491.00",
-            "low": "464.00",
-            "close": "484.50",
-            "change": "38.00",
-            "volume_shares": 21806000
-          },
-          {
-            "trade_date": "2026-11-11",
-            "open": "490.00",
-            "high": "525.00",
-            "low": "473.50",
-            "close": "521.00",
-            "change": "36.50",
-            "volume_shares": 31321000
-          },
-          {
-            "trade_date": "2026-11-12",
-            "open": "522.00",
-            "high": "573.00",
-            "low": "515.00",
-            "close": "517.00",
-            "change": "-4.00",
-            "volume_shares": 43279000
-          },
-          {
-            "trade_date": "2026-11-13",
-            "open": "568.00",
-            "high": "568.00",
-            "low": "552.00",
-            "close": "568.00",
-            "change": "51.00",
-            "volume_shares": 29076000
-          },
-          {
-            "trade_date": "2026-11-16",
-            "open": "571.00",
-            "high": "572.00",
-            "low": "512.00",
-            "close": "512.00",
-            "change": "-56.00",
-            "volume_shares": 36760000
-          },
-          {
-            "trade_date": "2026-11-17",
-            "open": "461.50",
-            "high": "507.00",
-            "low": "461.50",
-            "close": "481.00",
-            "change": "-31.00",
-            "volume_shares": 38468000
-          },
-          {
-            "trade_date": "2026-11-18",
-            "open": "509.00",
-            "high": "510.00",
-            "low": "433.00",
-            "close": "470.00",
-            "change": "-11.00",
-            "volume_shares": 51469000
-          },
-          {
-            "trade_date": "2026-11-19",
-            "open": "466.50",
-            "high": "473.00",
-            "low": "423.00",
-            "close": "423.00",
-            "change": "-47.00",
-            "volume_shares": 27837000
-          },
-          {
-            "trade_date": "2026-11-20",
-            "open": "381.00",
-            "high": "387.50",
-            "low": "381.00",
-            "close": "381.00",
-            "change": "-42.00",
-            "volume_shares": 14634000
-          },
-          {
-            "trade_date": "2026-11-23",
-            "open": "362.00",
-            "high": "414.00",
-            "low": "351.00",
-            "close": "408.50",
-            "change": "27.50",
-            "volume_shares": 33535000
-          },
-          {
-            "trade_date": "2026-11-24",
-            "open": "449.00",
-            "high": "449.00",
-            "low": "449.00",
-            "close": "449.00",
-            "change": "40.50",
-            "volume_shares": 1284000
-          },
-          {
-            "trade_date": "2026-11-25",
-            "open": "422.50",
-            "high": "465.00",
-            "low": "404.50",
-            "close": "404.50",
-            "change": "-44.50",
-            "volume_shares": 29368000
-          },
-          {
-            "trade_date": "2026-11-26",
-            "open": "444.50",
-            "high": "444.50",
-            "low": "428.50",
-            "close": "444.50",
-            "change": "40.00",
-            "volume_shares": 14550000
-          },
-          {
-            "trade_date": "2026-11-27",
-            "open": "460.50",
-            "high": "476.50",
-            "low": "438.50",
-            "close": "444.50",
-            "change": "0.00",
-            "volume_shares": 53887000
-          },
-          {
-            "trade_date": "2026-11-30",
-            "open": "478.00",
-            "high": "488.50",
-            "low": "476.00",
-            "close": "488.50",
-            "change": "44.00",
-            "volume_shares": 26578000
-          },
-          {
-            "trade_date": "2026-12-01",
-            "open": "523.00",
-            "high": "537.00",
-            "low": "508.00",
-            "close": "537.00",
-            "change": "48.50",
-            "volume_shares": 27123000
-          },
-          {
-            "trade_date": "2026-12-02",
-            "open": "563.00",
-            "high": "590.00",
-            "low": "552.00",
-            "close": "564.00",
-            "change": "27.00",
-            "volume_shares": 51759000
-          },
-          {
-            "trade_date": "2026-12-03",
-            "open": "569.00",
-            "high": "612.00",
-            "low": "566.00",
-            "close": "612.00",
-            "change": "48.00",
-            "volume_shares": 54484000
-          },
-          {
-            "trade_date": "2026-12-04",
-            "open": "603.00",
-            "high": "612.00",
-            "low": "571.00",
-            "close": "584.00",
-            "change": "-28.00",
-            "volume_shares": 35567000
-          },
-          {
-            "trade_date": "2026-12-07",
-            "open": "572.00",
-            "high": "574.00",
-            "low": "526.00",
-            "close": "526.00",
-            "change": "-58.00",
-            "volume_shares": 23356000
-          },
-          {
-            "trade_date": "2026-12-08",
-            "open": "540.00",
-            "high": "578.00",
-            "low": "526.00",
-            "close": "578.00",
-            "change": "52.00",
-            "volume_shares": 33347000
-          },
-          {
-            "trade_date": "2026-12-09",
-            "open": "587.00",
-            "high": "591.00",
-            "low": "542.00",
-            "close": "561.00",
-            "change": "-17.00",
-            "volume_shares": 54811000
-          },
-          {
-            "trade_date": "2026-12-10",
-            "open": "600.00",
-            "high": "602.00",
-            "low": "555.00",
-            "close": "565.00",
-            "change": "4.00",
-            "volume_shares": 39408000
-          }
-        ],
-        "daily_fallback_applied": false,
-        "data_status": "actual"
+        "reason": "invalid price: '除息'"
       },
       {
         "market": "TPEx",
         "stock_code": "4979",
         "stock_name": "華星光",
-        "trade_date": "2026-12-10",
-        "history_count": 120,
-        "ohlcv_history": [
-          {
-            "trade_date": "2026-05-06",
-            "open": "745.00",
-            "high": "762.00",
-            "low": "654.00",
-            "close": "703.00",
-            "change": "-15.00",
-            "volume_shares": 19855000
-          },
-          {
-            "trade_date": "2026-05-07",
-            "open": "700.00",
-            "high": "742.00",
-            "low": "661.00",
-            "close": "700.00",
-            "change": "-3.00",
-            "volume_shares": 15880000
-          },
-          {
-            "trade_date": "2026-05-08",
-            "open": "665.00",
-            "high": "695.00",
-            "low": "634.00",
-            "close": "660.00",
-            "change": "-40.00",
-            "volume_shares": 13739000
-          },
-          {
-            "trade_date": "2026-05-11",
-            "open": "680.00",
-            "high": "704.00",
-            "low": "660.00",
-            "close": "672.00",
-            "change": "12.00",
-            "volume_shares": 13520000
-          },
-          {
-            "trade_date": "2026-05-12",
-            "open": "703.00",
-            "high": "717.00",
-            "low": "652.00",
-            "close": "659.00",
-            "change": "-13.00",
-            "volume_shares": 19147000
-          },
-          {
-            "trade_date": "2026-05-13",
-            "open": "616.00",
-            "high": "620.00",
-            "low": "594.00",
-            "close": "600.00",
-            "change": "-59.00",
-            "volume_shares": 3059000
-          },
-          {
-            "trade_date": "2026-05-14",
-            "open": "630.00",
-            "high": "630.00",
-            "low": "580.00",
-            "close": "589.00",
-            "change": "-11.00",
-            "volume_shares": 1330000
-          },
-          {
-            "trade_date": "2026-05-15",
-            "open": "600.00",
-            "high": "600.00",
-            "low": "531.00",
-            "close": "531.00",
-            "change": "-58.00",
-            "volume_shares": 2825000
-          },
-          {
-            "trade_date": "2026-05-18",
-            "open": "506.00",
-            "high": "551.00",
-            "low": "502.00",
-            "close": "551.00",
-            "change": "20.00",
-            "volume_shares": 1463000
-          },
-          {
-            "trade_date": "2026-05-19",
-            "open": "541.00",
-            "high": "550.00",
-            "low": "523.00",
-            "close": "523.00",
-            "change": "-28.00",
-            "volume_shares": 952000
-          },
-          {
-            "trade_date": "2026-05-20",
-            "open": "523.00",
-            "high": "562.00",
-            "low": "523.00",
-            "close": "562.00",
-            "change": "39.00",
-            "volume_shares": 1115000
-          },
-          {
-            "trade_date": "2026-05-21",
-            "open": "579.00",
-            "high": "596.00",
-            "low": "574.00",
-            "close": "593.00",
-            "change": "31.00",
-            "volume_shares": 1102000
-          },
-          {
-            "trade_date": "2026-05-22",
-            "open": "625.00",
-            "high": "630.00",
-            "low": "620.00",
-            "close": "630.00",
-            "change": "37.00",
-            "volume_shares": 1159000
-          },
-          {
-            "trade_date": "2026-05-25",
-            "open": "647.00",
-            "high": "658.00",
-            "low": "635.00",
-            "close": "655.00",
-            "change": "25.00",
-            "volume_shares": 1357000
-          },
-          {
-            "trade_date": "2026-05-26",
-            "open": "665.00",
-            "high": "682.00",
-            "low": "630.00",
-            "close": "680.00",
-            "change": "25.00",
-            "volume_shares": 1510000
-          },
-          {
-            "trade_date": "2026-05-27",
-            "open": "690.00",
-            "high": "715.00",
-            "low": "620.00",
-            "close": "628.00",
-            "change": "-52.00",
-            "volume_shares": 16246000
-          },
-          {
-            "trade_date": "2026-05-28",
-            "open": "645.00",
-            "high": "654.00",
-            "low": "594.00",
-            "close": "604.00",
-            "change": "-24.00",
-            "volume_shares": 9770000
-          },
-          {
-            "trade_date": "2026-05-29",
-            "open": "610.00",
-            "high": "646.00",
-            "low": "608.00",
-            "close": "624.00",
-            "change": "20.00",
-            "volume_shares": 9534000
-          },
-          {
-            "trade_date": "2026-06-01",
-            "open": "622.00",
-            "high": "679.00",
-            "low": "618.00",
-            "close": "650.00",
-            "change": "26.00",
-            "volume_shares": 9215000
-          },
-          {
-            "trade_date": "2026-06-02",
-            "open": "671.00",
-            "high": "691.00",
-            "low": "630.00",
-            "close": "630.00",
-            "change": "-20.00",
-            "volume_shares": 16123000
-          },
-          {
-            "trade_date": "2026-06-03",
-            "open": "652.00",
-            "high": "652.00",
-            "low": "626.00",
-            "close": "637.00",
-            "change": "7.00",
-            "volume_shares": 1697000
-          },
-          {
-            "trade_date": "2026-06-04",
-            "open": "606.00",
-            "high": "612.00",
-            "low": "590.00",
-            "close": "590.00",
-            "change": "-47.00",
-            "volume_shares": 1385000
-          },
-          {
-            "trade_date": "2026-06-05",
-            "open": "550.00",
-            "high": "596.00",
-            "low": "545.00",
-            "close": "596.00",
-            "change": "6.00",
-            "volume_shares": 1360000
-          },
-          {
-            "trade_date": "2026-06-08",
-            "open": "537.00",
-            "high": "537.00",
-            "low": "537.00",
-            "close": "537.00",
-            "change": "-59.00",
-            "volume_shares": 798000
-          },
-          {
-            "trade_date": "2026-06-09",
-            "open": "552.00",
-            "high": "560.00",
-            "low": "544.00",
-            "close": "560.00",
-            "change": "23.00",
-            "volume_shares": 866000
-          },
-          {
-            "trade_date": "2026-06-10",
-            "open": "530.00",
-            "high": "531.00",
-            "low": "504.00",
-            "close": "504.00",
-            "change": "-56.00",
-            "volume_shares": 1566000
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "481.00",
-            "high": "481.00",
-            "low": "454.00",
-            "close": "473.00",
-            "change": "-31.00",
-            "volume_shares": 1903000
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "497.00",
-            "high": "510.00",
-            "low": "475.00",
-            "close": "501.00",
-            "change": "28.00",
-            "volume_shares": 1195000
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "522.00",
-            "high": "550.00",
-            "low": "516.00",
-            "close": "550.00",
-            "change": "49.00",
-            "volume_shares": 954000
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "552.00",
-            "high": "575.00",
-            "low": "552.00",
-            "close": "568.00",
-            "change": "18.00",
-            "volume_shares": 1211000
-          },
-          {
-            "trade_date": "2026-06-17",
-            "open": "540.00",
-            "high": "563.00",
-            "low": "532.00",
-            "close": "546.00",
-            "change": "-22.00",
-            "volume_shares": 6904000
-          },
-          {
-            "trade_date": "2026-06-18",
-            "open": "549.00",
-            "high": "586.00",
-            "low": "531.00",
-            "close": "567.00",
-            "change": "21.00",
-            "volume_shares": 7678000
-          },
-          {
-            "trade_date": "2026-06-22",
-            "open": "579.00",
-            "high": "585.00",
-            "low": "547.00",
-            "close": "552.00",
-            "change": "-15.00",
-            "volume_shares": 6811000
-          },
-          {
-            "trade_date": "2026-06-23",
-            "open": "561.00",
-            "high": "568.00",
-            "low": "525.00",
-            "close": "525.00",
-            "change": "-27.00",
-            "volume_shares": 5589000
-          },
-          {
-            "trade_date": "2026-06-24",
-            "open": "517.00",
-            "high": "542.00",
-            "low": "499.00",
-            "close": "500.00",
-            "change": "-25.00",
-            "volume_shares": 7284000
-          },
-          {
-            "trade_date": "2026-06-25",
-            "open": "515.00",
-            "high": "515.00",
-            "low": "475.00",
-            "close": "475.50",
-            "change": "-24.50",
-            "volume_shares": 8371000
-          },
-          {
-            "trade_date": "2026-06-26",
-            "open": "473.00",
-            "high": "489.50",
-            "low": "450.50",
-            "close": "459.00",
-            "change": "-16.50",
-            "volume_shares": 8978000
-          },
-          {
-            "trade_date": "2026-06-29",
-            "open": "460.50",
-            "high": "472.50",
-            "low": "445.00",
-            "close": "456.50",
-            "change": "-2.50",
-            "volume_shares": 6210000
-          },
-          {
-            "trade_date": "2026-06-30",
-            "open": "470.50",
-            "high": "483.50",
-            "low": "464.00",
-            "close": "474.00",
-            "change": "17.50",
-            "volume_shares": 5242000
-          },
-          {
-            "trade_date": "2026-07-01",
-            "open": "482.50",
-            "high": "483.00",
-            "low": "447.00",
-            "close": "450.50",
-            "change": "-23.50",
-            "volume_shares": 6984000
-          },
-          {
-            "trade_date": "2026-07-02",
-            "open": "441.50",
-            "high": "449.00",
-            "low": "432.00",
-            "close": "445.00",
-            "change": "-5.50",
-            "volume_shares": 5473000
-          },
-          {
-            "trade_date": "2026-07-03",
-            "open": "435.50",
-            "high": "489.00",
-            "low": "435.50",
-            "close": "468.50",
-            "change": "23.50",
-            "volume_shares": 10451000
-          },
-          {
-            "trade_date": "2026-07-06",
-            "open": "472.00",
-            "high": "483.00",
-            "low": "451.50",
-            "close": "457.00",
-            "change": "-11.50",
-            "volume_shares": 5655000
-          },
-          {
-            "trade_date": "2026-07-07",
-            "open": "461.50",
-            "high": "488.00",
-            "low": "424.00",
-            "close": "428.00",
-            "change": "-29.00",
-            "volume_shares": 9040000
-          },
-          {
-            "trade_date": "2026-07-08",
-            "open": "432.00",
-            "high": "451.50",
-            "low": "424.50",
-            "close": "434.50",
-            "change": "6.50",
-            "volume_shares": 7132000
-          },
-          {
-            "trade_date": "2026-07-09",
-            "open": "439.00",
-            "high": "443.00",
-            "low": "429.50",
-            "close": "432.50",
-            "change": "-2.00",
-            "volume_shares": 2978000
-          },
-          {
-            "trade_date": "2026-07-13",
-            "open": "443.00",
-            "high": "451.00",
-            "low": "413.50",
-            "close": "419.00",
-            "change": "-13.50",
-            "volume_shares": 4491000
-          },
-          {
-            "trade_date": "2026-07-14",
-            "open": "420.00",
-            "high": "442.00",
-            "low": "382.50",
-            "close": "403.00",
-            "change": "-14.00",
-            "volume_shares": 6631000
-          },
-          {
-            "trade_date": "2026-07-15",
-            "open": "415.50",
-            "high": "419.00",
-            "low": "401.50",
-            "close": "410.00",
-            "change": "7.00",
-            "volume_shares": 4208000
-          },
-          {
-            "trade_date": "2026-07-16",
-            "open": "401.00",
-            "high": "404.00",
-            "low": "385.00",
-            "close": "392.00",
-            "change": "-18.00",
-            "volume_shares": 5002000
-          },
-          {
-            "trade_date": "2026-07-17",
-            "open": "376.50",
-            "high": "382.50",
-            "low": "353.00",
-            "close": "356.00",
-            "change": "-36.00",
-            "volume_shares": 6711000
-          },
-          {
-            "trade_date": "2026-07-20",
-            "open": "358.00",
-            "high": "362.00",
-            "low": "320.50",
-            "close": "340.00",
-            "change": "-16.00",
-            "volume_shares": 6524000
-          },
-          {
-            "trade_date": "2026-07-21",
-            "open": "348.50",
-            "high": "358.50",
-            "low": "342.50",
-            "close": "357.00",
-            "change": "17.00",
-            "volume_shares": 4664000
-          },
-          {
-            "trade_date": "2026-07-22",
-            "open": "375.50",
-            "high": "384.00",
-            "low": "366.50",
-            "close": "379.00",
-            "change": "22.00",
-            "volume_shares": 8611000
-          },
-          {
-            "trade_date": "2026-07-23",
-            "open": "376.50",
-            "high": "416.50",
-            "low": "375.50",
-            "close": "407.50",
-            "change": "28.50",
-            "volume_shares": 13585000
-          },
-          {
-            "trade_date": "2026-07-24",
-            "open": "401.00",
-            "high": "448.00",
-            "low": "397.50",
-            "close": "426.50",
-            "change": "19.00",
-            "volume_shares": 25337000
-          },
-          {
-            "trade_date": "2026-07-27",
-            "open": "434.00",
-            "high": "467.50",
-            "low": "421.50",
-            "close": "448.50",
-            "change": "22.00",
-            "volume_shares": 35422000
-          },
-          {
-            "trade_date": "2026-07-28",
-            "open": "423.00",
-            "high": "454.50",
-            "low": "422.50",
-            "close": "427.00",
-            "change": "-21.50",
-            "volume_shares": 33197000
-          },
-          {
-            "trade_date": "2026-07-29",
-            "open": "427.50",
-            "high": "433.00",
-            "low": "384.50",
-            "close": "384.50",
-            "change": "-42.50",
-            "volume_shares": 17717000
-          },
-          {
-            "trade_date": "2026-07-30",
-            "open": "347.00",
-            "high": "377.50",
-            "low": "346.50",
-            "close": "346.50",
-            "change": "-38.00",
-            "volume_shares": 2394000
-          },
-          {
-            "trade_date": "2026-07-31",
-            "open": "380.50",
-            "high": "380.50",
-            "low": "360.00",
-            "close": "370.00",
-            "change": "23.50",
-            "volume_shares": 2636000
-          },
-          {
-            "trade_date": "2026-08-03",
-            "open": "371.50",
-            "high": "407.00",
-            "low": "371.50",
-            "close": "407.00",
-            "change": "37.00",
-            "volume_shares": 2637000
-          },
-          {
-            "trade_date": "2026-08-04",
-            "open": "425.00",
-            "high": "447.50",
-            "low": "425.00",
-            "close": "447.50",
-            "change": "40.50",
-            "volume_shares": 3297000
-          },
-          {
-            "trade_date": "2026-08-05",
-            "open": "492.00",
-            "high": "492.00",
-            "low": "480.00",
-            "close": "492.00",
-            "change": "44.50",
-            "volume_shares": 7055000
-          },
-          {
-            "trade_date": "2026-08-06",
-            "open": "472.50",
-            "high": "494.50",
-            "low": "472.50",
-            "close": "488.00",
-            "change": "-4.00",
-            "volume_shares": 3294000
-          },
-          {
-            "trade_date": "2026-08-07",
-            "open": "494.00",
-            "high": "498.00",
-            "low": "473.00",
-            "close": "488.00",
-            "change": "0.00",
-            "volume_shares": 2430000
-          },
-          {
-            "trade_date": "2026-08-10",
-            "open": "517.00",
-            "high": "536.00",
-            "low": "508.00",
-            "close": "536.00",
-            "change": "48.00",
-            "volume_shares": 9419000
-          },
-          {
-            "trade_date": "2026-08-11",
-            "open": "520.00",
-            "high": "558.00",
-            "low": "506.00",
-            "close": "510.00",
-            "change": "-26.00",
-            "volume_shares": 20577000
-          },
-          {
-            "trade_date": "2026-08-12",
-            "open": "529.00",
-            "high": "561.00",
-            "low": "529.00",
-            "close": "561.00",
-            "change": "51.00",
-            "volume_shares": 17490000
-          },
-          {
-            "trade_date": "2026-08-13",
-            "open": "579.00",
-            "high": "615.00",
-            "low": "560.00",
-            "close": "564.00",
-            "change": "3.00",
-            "volume_shares": 26516000
-          },
-          {
-            "trade_date": "2026-08-14",
-            "open": "550.00",
-            "high": "565.00",
-            "low": "508.00",
-            "close": "522.00",
-            "change": "-42.00",
-            "volume_shares": 4100000
-          },
-          {
-            "trade_date": "2026-08-17",
-            "open": "540.00",
-            "high": "545.00",
-            "low": "521.00",
-            "close": "545.00",
-            "change": "23.00",
-            "volume_shares": 1672000
-          },
-          {
-            "trade_date": "2026-08-18",
-            "open": "550.00",
-            "high": "550.00",
-            "low": "515.00",
-            "close": "528.00",
-            "change": "-17.00",
-            "volume_shares": 2081000
-          },
-          {
-            "trade_date": "2026-08-19",
-            "open": "495.00",
-            "high": "533.00",
-            "low": "495.00",
-            "close": "529.00",
-            "change": "1.00",
-            "volume_shares": 1350000
-          },
-          {
-            "trade_date": "2026-08-20",
-            "open": "542.00",
-            "high": "570.00",
-            "low": "518.00",
-            "close": "570.00",
-            "change": "41.00",
-            "volume_shares": 1605000
-          },
-          {
-            "trade_date": "2026-08-21",
-            "open": "570.00",
-            "high": "605.00",
-            "low": "552.00",
-            "close": "577.00",
-            "change": "7.00",
-            "volume_shares": 19155000
-          },
-          {
-            "trade_date": "2026-09-01",
-            "open": "609.00",
-            "high": "613.00",
-            "low": "595.00",
-            "close": "600.00",
-            "change": "-9.00",
-            "volume_shares": 2166000
-          },
-          {
-            "trade_date": "2026-09-02",
-            "open": "600.00",
-            "high": "624.00",
-            "low": "600.00",
-            "close": "624.00",
-            "change": "24.00",
-            "volume_shares": 2764000
-          },
-          {
-            "trade_date": "2026-09-03",
-            "open": "633.00",
-            "high": "635.00",
-            "low": "572.00",
-            "close": "572.00",
-            "change": "-52.00",
-            "volume_shares": 2781000
-          },
-          {
-            "trade_date": "2026-09-04",
-            "open": "615.00",
-            "high": "629.00",
-            "low": "590.00",
-            "close": "629.00",
-            "change": "57.00",
-            "volume_shares": 19026000
-          },
-          {
-            "trade_date": "2026-09-07",
-            "open": "630.00",
-            "high": "635.00",
-            "low": "590.00",
-            "close": "590.00",
-            "change": "-39.00",
-            "volume_shares": 15731000
-          },
-          {
-            "trade_date": "2026-09-08",
-            "open": "598.00",
-            "high": "630.00",
-            "low": "590.00",
-            "close": "605.00",
-            "change": "15.00",
-            "volume_shares": 12788000
-          },
-          {
-            "trade_date": "2026-09-09",
-            "open": "631.00",
-            "high": "658.00",
-            "low": "602.00",
-            "close": "610.00",
-            "change": "5.00",
-            "volume_shares": 16117000
-          },
-          {
-            "trade_date": "2026-09-10",
-            "open": "601.00",
-            "high": "602.00",
-            "low": "571.00",
-            "close": "571.00",
-            "change": "-39.00",
-            "volume_shares": 8972000
-          },
-          {
-            "trade_date": "2026-09-11",
-            "open": "545.00",
-            "high": "558.00",
-            "low": "525.00",
-            "close": "531.00",
-            "change": "-40.00",
-            "volume_shares": 1939000
-          },
-          {
-            "trade_date": "2026-09-14",
-            "open": "510.00",
-            "high": "547.00",
-            "low": "508.00",
-            "close": "547.00",
-            "change": "16.00",
-            "volume_shares": 1017000
-          },
-          {
-            "trade_date": "2026-09-15",
-            "open": "542.00",
-            "high": "542.00",
-            "low": "501.00",
-            "close": "509.00",
-            "change": "-38.00",
-            "volume_shares": 1855000
-          },
-          {
-            "trade_date": "2026-09-16",
-            "open": "516.00",
-            "high": "547.00",
-            "low": "510.00",
-            "close": "547.00",
-            "change": "38.00",
-            "volume_shares": 1071000
-          },
-          {
-            "trade_date": "2026-09-17",
-            "open": "556.00",
-            "high": "561.00",
-            "low": "532.00",
-            "close": "556.00",
-            "change": "9.00",
-            "volume_shares": 982000
-          },
-          {
-            "trade_date": "2026-09-18",
-            "open": "578.00",
-            "high": "611.00",
-            "low": "571.00",
-            "close": "611.00",
-            "change": "55.00",
-            "volume_shares": 10013000
-          },
-          {
-            "trade_date": "2026-09-21",
-            "open": "616.00",
-            "high": "650.00",
-            "low": "609.00",
-            "close": "618.00",
-            "change": "7.00",
-            "volume_shares": 14729000
-          },
-          {
-            "trade_date": "2026-10-01",
-            "open": "570.00",
-            "high": "572.00",
-            "low": "545.00",
-            "close": "557.00",
-            "change": "-12.00",
-            "volume_shares": 1104000
-          },
-          {
-            "trade_date": "2026-10-02",
-            "open": "564.00",
-            "high": "585.00",
-            "low": "564.00",
-            "close": "585.00",
-            "change": "28.00",
-            "volume_shares": 1318000
-          },
-          {
-            "trade_date": "2026-10-05",
-            "open": "605.00",
-            "high": "605.00",
-            "low": "580.00",
-            "close": "598.00",
-            "change": "13.00",
-            "volume_shares": 1322000
-          },
-          {
-            "trade_date": "2026-10-06",
-            "open": "610.00",
-            "high": "622.00",
-            "low": "561.00",
-            "close": "568.00",
-            "change": "-30.00",
-            "volume_shares": 11343000
-          },
-          {
-            "trade_date": "2026-10-07",
-            "open": "585.00",
-            "high": "605.00",
-            "low": "574.00",
-            "close": "579.00",
-            "change": "11.00",
-            "volume_shares": 12159000
-          },
-          {
-            "trade_date": "2026-10-08",
-            "open": "570.00",
-            "high": "574.00",
-            "low": "558.00",
-            "close": "565.00",
-            "change": "-14.00",
-            "volume_shares": 3603000
-          },
-          {
-            "trade_date": "2026-10-12",
-            "open": "571.00",
-            "high": "583.00",
-            "low": "557.00",
-            "close": "582.00",
-            "change": "17.00",
-            "volume_shares": 3784000
-          },
-          {
-            "trade_date": "2026-10-13",
-            "open": "563.00",
-            "high": "573.00",
-            "low": "524.00",
-            "close": "535.00",
-            "change": "-47.00",
-            "volume_shares": 7948000
-          },
-          {
-            "trade_date": "2026-10-14",
-            "open": "536.00",
-            "high": "588.00",
-            "low": "532.00",
-            "close": "588.00",
-            "change": "53.00",
-            "volume_shares": 10294000
-          },
-          {
-            "trade_date": "2026-10-15",
-            "open": "560.00",
-            "high": "574.00",
-            "low": "539.00",
-            "close": "542.00",
-            "change": "-46.00",
-            "volume_shares": 9225000
-          },
-          {
-            "trade_date": "2026-10-16",
-            "open": "551.00",
-            "high": "552.00",
-            "low": "510.00",
-            "close": "520.00",
-            "change": "-22.00",
-            "volume_shares": 9795000
-          },
-          {
-            "trade_date": "2026-10-19",
-            "open": "498.50",
-            "high": "502.00",
-            "low": "468.00",
-            "close": "480.00",
-            "change": "-40.00",
-            "volume_shares": 2315000
-          },
-          {
-            "trade_date": "2026-10-20",
-            "open": "490.00",
-            "high": "500.00",
-            "low": "466.00",
-            "close": "470.00",
-            "change": "-10.00",
-            "volume_shares": 1489000
-          },
-          {
-            "trade_date": "2026-10-21",
-            "open": "488.00",
-            "high": "490.00",
-            "low": "470.00",
-            "close": "488.00",
-            "change": "18.00",
-            "volume_shares": 1031000
-          },
-          {
-            "trade_date": "2026-10-22",
-            "open": "490.00",
-            "high": "490.00",
-            "low": "445.00",
-            "close": "450.00",
-            "change": "-38.00",
-            "volume_shares": 1234000
-          },
-          {
-            "trade_date": "2026-10-27",
-            "open": "470.00",
-            "high": "470.00",
-            "low": "450.00",
-            "close": "467.50",
-            "change": "17.50",
-            "volume_shares": 786000
-          },
-          {
-            "trade_date": "2026-10-28",
-            "open": "480.50",
-            "high": "500.00",
-            "low": "480.50",
-            "close": "488.50",
-            "change": "21.00",
-            "volume_shares": 4768000
-          },
-          {
-            "trade_date": "2026-11-02",
-            "open": "433.00",
-            "high": "450.00",
-            "low": "423.00",
-            "close": "426.00",
-            "change": "-21.00",
-            "volume_shares": 7825000
-          },
-          {
-            "trade_date": "2026-11-03",
-            "open": "405.50",
-            "high": "409.00",
-            "low": "383.50",
-            "close": "383.50",
-            "change": "-42.50",
-            "volume_shares": 7575000
-          },
-          {
-            "trade_date": "2026-11-04",
-            "open": "383.50",
-            "high": "388.00",
-            "low": "347.50",
-            "close": "376.00",
-            "change": "-7.50",
-            "volume_shares": 9078000
-          },
-          {
-            "trade_date": "2026-11-05",
-            "open": "366.00",
-            "high": "371.50",
-            "low": "341.50",
-            "close": "346.50",
-            "change": "-29.50",
-            "volume_shares": 6962000
-          },
-          {
-            "trade_date": "2026-12-01",
-            "open": "307.00",
-            "high": "325.50",
-            "low": "306.00",
-            "close": "325.50",
-            "change": "29.50",
-            "volume_shares": 9475000
-          },
-          {
-            "trade_date": "2026-12-02",
-            "open": "336.00",
-            "high": "340.00",
-            "low": "298.00",
-            "close": "304.00",
-            "change": "-21.50",
-            "volume_shares": 10496000
-          },
-          {
-            "trade_date": "2026-12-03",
-            "open": "301.00",
-            "high": "334.00",
-            "low": "301.00",
-            "close": "334.00",
-            "change": "30.00",
-            "volume_shares": 7250000
-          },
-          {
-            "trade_date": "2026-12-04",
-            "open": "348.50",
-            "high": "367.00",
-            "low": "336.00",
-            "close": "338.50",
-            "change": "4.50",
-            "volume_shares": 21150000
-          },
-          {
-            "trade_date": "2026-12-07",
-            "open": "324.50",
-            "high": "331.00",
-            "low": "305.00",
-            "close": "313.50",
-            "change": "-25.00",
-            "volume_shares": 8198000
-          },
-          {
-            "trade_date": "2026-12-08",
-            "open": "301.00",
-            "high": "321.50",
-            "low": "293.00",
-            "close": "315.00",
-            "change": "1.50",
-            "volume_shares": 9405000
-          },
-          {
-            "trade_date": "2026-12-09",
-            "open": "310.00",
-            "high": "346.50",
-            "low": "305.00",
-            "close": "338.50",
-            "change": "23.50",
-            "volume_shares": 18054000
-          },
-          {
-            "trade_date": "2026-12-10",
-            "open": "352.50",
-            "high": "358.00",
-            "low": "320.00",
-            "close": "329.50",
-            "change": "-9.00",
-            "volume_shares": 18242000
-          }
-        ],
-        "daily_fallback_applied": false,
-        "data_status": "actual"
-      },
+        "reason": "invalid price: '除息'"
+      }
+    ],
+    "records": [
       {
         "market": "TWSE",
         "stock_code": "2049",
@@ -3083,204 +856,6 @@
         "trade_date": "2026-12-10",
         "history_count": 120,
         "ohlcv_history": [
-          {
-            "trade_date": "2026-05-18",
-            "open": "392.50",
-            "high": "392.50",
-            "low": "375.00",
-            "close": "378.50",
-            "change": "-14.00",
-            "volume_shares": 8081469
-          },
-          {
-            "trade_date": "2026-05-19",
-            "open": "381.00",
-            "high": "383.50",
-            "low": "367.00",
-            "close": "376.00",
-            "change": "-2.50",
-            "volume_shares": 8261654
-          },
-          {
-            "trade_date": "2026-05-20",
-            "open": "378.00",
-            "high": "378.00",
-            "low": "355.50",
-            "close": "359.50",
-            "change": "-16.50",
-            "volume_shares": 7334644
-          },
-          {
-            "trade_date": "2026-05-21",
-            "open": "364.00",
-            "high": "378.00",
-            "low": "362.50",
-            "close": "373.50",
-            "change": "14.00",
-            "volume_shares": 5592770
-          },
-          {
-            "trade_date": "2026-05-22",
-            "open": "381.00",
-            "high": "386.00",
-            "low": "373.00",
-            "close": "376.50",
-            "change": "3.00",
-            "volume_shares": 5779172
-          },
-          {
-            "trade_date": "2026-05-25",
-            "open": "379.00",
-            "high": "403.00",
-            "low": "378.00",
-            "close": "395.00",
-            "change": "18.50",
-            "volume_shares": 7865207
-          },
-          {
-            "trade_date": "2026-05-26",
-            "open": "413.00",
-            "high": "426.00",
-            "low": "393.50",
-            "close": "409.50",
-            "change": "14.50",
-            "volume_shares": 9959725
-          },
-          {
-            "trade_date": "2026-05-27",
-            "open": "415.00",
-            "high": "425.00",
-            "low": "402.50",
-            "close": "409.00",
-            "change": "-0.50",
-            "volume_shares": 7797803
-          },
-          {
-            "trade_date": "2026-05-28",
-            "open": "418.00",
-            "high": "418.00",
-            "low": "383.00",
-            "close": "388.00",
-            "change": "-21.00",
-            "volume_shares": 9726639
-          },
-          {
-            "trade_date": "2026-05-29",
-            "open": "402.50",
-            "high": "406.00",
-            "low": "384.00",
-            "close": "389.00",
-            "change": "1.00",
-            "volume_shares": 7950787
-          },
-          {
-            "trade_date": "2026-06-01",
-            "open": "392.50",
-            "high": "398.50",
-            "low": "387.00",
-            "close": "387.50",
-            "change": "-1.50",
-            "volume_shares": 5578905
-          },
-          {
-            "trade_date": "2026-06-02",
-            "open": "391.00",
-            "high": "393.50",
-            "low": "354.00",
-            "close": "364.00",
-            "change": "-23.50",
-            "volume_shares": 10348396
-          },
-          {
-            "trade_date": "2026-06-03",
-            "open": "372.50",
-            "high": "373.50",
-            "low": "362.50",
-            "close": "369.00",
-            "change": "5.00",
-            "volume_shares": 5201014
-          },
-          {
-            "trade_date": "2026-06-04",
-            "open": "365.00",
-            "high": "366.00",
-            "low": "352.00",
-            "close": "358.00",
-            "change": "-11.00",
-            "volume_shares": 4085973
-          },
-          {
-            "trade_date": "2026-06-05",
-            "open": "351.00",
-            "high": "355.00",
-            "low": "340.50",
-            "close": "345.00",
-            "change": "-13.00",
-            "volume_shares": 7178751
-          },
-          {
-            "trade_date": "2026-06-08",
-            "open": "316.50",
-            "high": "330.50",
-            "low": "313.00",
-            "close": "329.50",
-            "change": "-15.50",
-            "volume_shares": 5375250
-          },
-          {
-            "trade_date": "2026-06-09",
-            "open": "333.50",
-            "high": "345.00",
-            "low": "330.00",
-            "close": "345.00",
-            "change": "15.50",
-            "volume_shares": 4040484
-          },
-          {
-            "trade_date": "2026-06-10",
-            "open": "338.00",
-            "high": "341.50",
-            "low": "325.50",
-            "close": "326.00",
-            "change": "-19.00",
-            "volume_shares": 3457720
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "320.00",
-            "high": "327.00",
-            "low": "309.50",
-            "close": "318.50",
-            "change": "-7.50",
-            "volume_shares": 4483661
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "332.00",
-            "high": "332.00",
-            "low": "319.50",
-            "close": "323.50",
-            "change": "5.00",
-            "volume_shares": 2718761
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "334.50",
-            "high": "334.50",
-            "low": "327.50",
-            "close": "329.50",
-            "change": "6.00",
-            "volume_shares": 2599835
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "333.00",
-            "high": "333.00",
-            "low": "320.50",
-            "close": "324.50",
-            "change": "-5.00",
-            "volume_shares": 2138176
-          },
           {
             "trade_date": "2026-06-17",
             "open": "320.00",
@@ -3696,6 +1271,60 @@
             "volume_shares": 5394098
           },
           {
+            "trade_date": "2026-08-24",
+            "open": "350.00",
+            "high": "360.50",
+            "low": "342.50",
+            "close": "343.50",
+            "change": "-5.50",
+            "volume_shares": 2903949
+          },
+          {
+            "trade_date": "2026-08-25",
+            "open": "341.00",
+            "high": "346.00",
+            "low": "332.50",
+            "close": "345.50",
+            "change": "2.00",
+            "volume_shares": 2758359
+          },
+          {
+            "trade_date": "2026-08-26",
+            "open": "345.00",
+            "high": "354.00",
+            "low": "342.00",
+            "close": "353.00",
+            "change": "7.50",
+            "volume_shares": 2091342
+          },
+          {
+            "trade_date": "2026-08-27",
+            "open": "354.50",
+            "high": "371.50",
+            "low": "354.50",
+            "close": "359.50",
+            "change": "6.50",
+            "volume_shares": 3367874
+          },
+          {
+            "trade_date": "2026-08-28",
+            "open": "362.50",
+            "high": "365.50",
+            "low": "346.00",
+            "close": "354.00",
+            "change": "-5.50",
+            "volume_shares": 3576644
+          },
+          {
+            "trade_date": "2026-08-31",
+            "open": "350.00",
+            "high": "351.00",
+            "low": "340.00",
+            "close": "350.00",
+            "change": "-4.00",
+            "volume_shares": 2579042
+          },
+          {
             "trade_date": "2026-09-01",
             "open": "349.00",
             "high": "366.00",
@@ -3730,6 +1359,150 @@
             "close": "363.00",
             "change": "18.50",
             "volume_shares": 4629639
+          },
+          {
+            "trade_date": "2026-09-07",
+            "open": "371.00",
+            "high": "377.50",
+            "low": "362.50",
+            "close": "364.50",
+            "change": "1.50",
+            "volume_shares": 3895952
+          },
+          {
+            "trade_date": "2026-09-08",
+            "open": "367.00",
+            "high": "367.00",
+            "low": "349.00",
+            "close": "350.00",
+            "change": "-14.50",
+            "volume_shares": 2971158
+          },
+          {
+            "trade_date": "2026-09-09",
+            "open": "352.00",
+            "high": "381.50",
+            "low": "352.00",
+            "close": "370.50",
+            "change": "20.50",
+            "volume_shares": 8565244
+          },
+          {
+            "trade_date": "2026-09-10",
+            "open": "368.00",
+            "high": "369.00",
+            "low": "358.00",
+            "close": "363.00",
+            "change": "-7.50",
+            "volume_shares": 3704993
+          },
+          {
+            "trade_date": "2026-09-11",
+            "open": "354.50",
+            "high": "378.00",
+            "low": "346.00",
+            "close": "359.00",
+            "change": "-4.00",
+            "volume_shares": 8834128
+          },
+          {
+            "trade_date": "2026-09-14",
+            "open": "349.50",
+            "high": "350.00",
+            "low": "323.50",
+            "close": "323.50",
+            "change": "-35.50",
+            "volume_shares": 9175490
+          },
+          {
+            "trade_date": "2026-09-15",
+            "open": "318.00",
+            "high": "334.50",
+            "low": "313.50",
+            "close": "329.00",
+            "change": "5.50",
+            "volume_shares": 5290726
+          },
+          {
+            "trade_date": "2026-09-16",
+            "open": "330.00",
+            "high": "332.50",
+            "low": "325.00",
+            "close": "331.50",
+            "change": "2.50",
+            "volume_shares": 2282437
+          },
+          {
+            "trade_date": "2026-09-17",
+            "open": "334.00",
+            "high": "339.00",
+            "low": "332.00",
+            "close": "336.00",
+            "change": "4.50",
+            "volume_shares": 2515565
+          },
+          {
+            "trade_date": "2026-09-18",
+            "open": "339.50",
+            "high": "341.50",
+            "low": "331.00",
+            "close": "334.50",
+            "change": "-1.50",
+            "volume_shares": 2691002
+          },
+          {
+            "trade_date": "2026-09-21",
+            "open": "339.00",
+            "high": "339.00",
+            "low": "332.50",
+            "close": "334.00",
+            "change": "-0.50",
+            "volume_shares": 1300568
+          },
+          {
+            "trade_date": "2026-09-22",
+            "open": "337.00",
+            "high": "338.00",
+            "low": "331.00",
+            "close": "331.00",
+            "change": "-3.00",
+            "volume_shares": 1648560
+          },
+          {
+            "trade_date": "2026-09-23",
+            "open": "335.00",
+            "high": "335.00",
+            "low": "323.00",
+            "close": "323.50",
+            "change": "-7.50",
+            "volume_shares": 1690522
+          },
+          {
+            "trade_date": "2026-09-24",
+            "open": "321.00",
+            "high": "327.50",
+            "low": "320.00",
+            "close": "325.50",
+            "change": "2.00",
+            "volume_shares": 1357804
+          },
+          {
+            "trade_date": "2026-09-29",
+            "open": "326.00",
+            "high": "338.50",
+            "low": "325.50",
+            "close": "335.50",
+            "change": "10.00",
+            "volume_shares": 2189754
+          },
+          {
+            "trade_date": "2026-09-30",
+            "open": "338.50",
+            "high": "343.00",
+            "low": "334.50",
+            "close": "335.00",
+            "change": "-0.50",
+            "volume_shares": 1637089
           },
           {
             "trade_date": "2026-10-01",
@@ -4174,51 +1947,6 @@
         "trade_date": "2026-12-10",
         "history_count": 120,
         "ohlcv_history": [
-          {
-            "trade_date": "2026-06-10",
-            "open": "365.50",
-            "high": "382.00",
-            "low": "355.50",
-            "close": "355.50",
-            "change": "-39.50",
-            "volume_shares": 14717488
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "343.00",
-            "high": "350.00",
-            "low": "320.00",
-            "close": "320.00",
-            "change": "-35.50",
-            "volume_shares": 13723008
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "338.00",
-            "high": "352.00",
-            "low": "326.50",
-            "close": "352.00",
-            "change": "32.00",
-            "volume_shares": 12419013
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "371.00",
-            "high": "373.50",
-            "low": "355.00",
-            "close": "369.00",
-            "change": "17.00",
-            "volume_shares": 15918921
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "387.00",
-            "high": "405.50",
-            "low": "387.00",
-            "close": "405.50",
-            "change": "36.50",
-            "volume_shares": 17713592
-          },
           {
             "trade_date": "2026-06-17",
             "open": "399.00",
@@ -4823,6 +2551,51 @@
             "volume_shares": 15658626
           },
           {
+            "trade_date": "2026-09-22",
+            "open": "570.00",
+            "high": "570.00",
+            "low": "537.00",
+            "close": "547.00",
+            "change": "-25.00",
+            "volume_shares": 18755075
+          },
+          {
+            "trade_date": "2026-09-23",
+            "open": "541.00",
+            "high": "552.00",
+            "low": "535.00",
+            "close": "552.00",
+            "change": "5.00",
+            "volume_shares": 3310728
+          },
+          {
+            "trade_date": "2026-09-24",
+            "open": "547.00",
+            "high": "555.00",
+            "low": "542.00",
+            "close": "554.00",
+            "change": "2.00",
+            "volume_shares": 1640793
+          },
+          {
+            "trade_date": "2026-09-29",
+            "open": "543.00",
+            "high": "550.00",
+            "low": "540.00",
+            "close": "543.00",
+            "change": "-11.00",
+            "volume_shares": 1025212
+          },
+          {
+            "trade_date": "2026-09-30",
+            "open": "544.00",
+            "high": "555.00",
+            "low": "544.00",
+            "close": "552.00",
+            "change": "9.00",
+            "volume_shares": 1395143
+          },
+          {
             "trade_date": "2026-10-01",
             "open": "552.00",
             "high": "552.00",
@@ -5265,69 +3038,6 @@
         "trade_date": "2026-12-10",
         "history_count": 120,
         "ohlcv_history": [
-          {
-            "trade_date": "2026-06-08",
-            "open": "564.00",
-            "high": "601.00",
-            "low": "564.00",
-            "close": "601.00",
-            "change": "-25.00",
-            "volume_shares": 1731365
-          },
-          {
-            "trade_date": "2026-06-09",
-            "open": "630.00",
-            "high": "661.00",
-            "low": "618.00",
-            "close": "661.00",
-            "change": "60.00",
-            "volume_shares": 1905446
-          },
-          {
-            "trade_date": "2026-06-10",
-            "open": "661.00",
-            "high": "725.00",
-            "low": "639.00",
-            "close": "642.00",
-            "change": "-19.00",
-            "volume_shares": 2749064
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "655.00",
-            "high": "695.00",
-            "low": "590.00",
-            "close": "695.00",
-            "change": "53.00",
-            "volume_shares": 3544235
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "764.00",
-            "high": "764.00",
-            "low": "764.00",
-            "close": "764.00",
-            "change": "69.00",
-            "volume_shares": 2566138
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "840.00",
-            "high": "840.00",
-            "low": "840.00",
-            "close": "840.00",
-            "change": "76.00",
-            "volume_shares": 2593202
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "882.00",
-            "high": "915.00",
-            "low": "785.00",
-            "close": "815.00",
-            "change": "-25.00",
-            "volume_shares": 19549082
-          },
           {
             "trade_date": "2026-06-17",
             "open": "830.00",
@@ -5968,6 +3678,15 @@
             "volume_shares": 5185200
           },
           {
+            "trade_date": "2026-09-30",
+            "open": "815.00",
+            "high": "822.00",
+            "low": "790.00",
+            "close": "791.00",
+            "change": "-5.00",
+            "volume_shares": 6314086
+          },
+          {
             "trade_date": "2026-10-01",
             "open": "796.00",
             "high": "870.00",
@@ -6083,6 +3802,60 @@
             "close": "794.00",
             "change": "59.00",
             "volume_shares": 13315873
+          },
+          {
+            "trade_date": "2026-10-21",
+            "open": "836.00",
+            "high": "859.00",
+            "low": "796.00",
+            "close": "815.00",
+            "change": "21.00",
+            "volume_shares": 15616955
+          },
+          {
+            "trade_date": "2026-10-22",
+            "open": "832.00",
+            "high": "844.00",
+            "low": "750.00",
+            "close": "756.00",
+            "change": "-59.00",
+            "volume_shares": 12214716
+          },
+          {
+            "trade_date": "2026-10-27",
+            "open": "780.00",
+            "high": "783.00",
+            "low": "704.00",
+            "close": "706.00",
+            "change": "-50.00",
+            "volume_shares": 11863960
+          },
+          {
+            "trade_date": "2026-10-28",
+            "open": "737.00",
+            "high": "756.00",
+            "low": "729.00",
+            "close": "751.00",
+            "change": "45.00",
+            "volume_shares": 5848294
+          },
+          {
+            "trade_date": "2026-10-29",
+            "open": "751.00",
+            "high": "778.00",
+            "low": "729.00",
+            "close": "767.00",
+            "change": "16.00",
+            "volume_shares": 7027472
+          },
+          {
+            "trade_date": "2026-10-30",
+            "open": "720.00",
+            "high": "732.00",
+            "low": "705.00",
+            "close": "707.00",
+            "change": "-60.00",
+            "volume_shares": 5897542
           },
           {
             "trade_date": "2026-11-02",
@@ -6356,159 +4129,6 @@
         "trade_date": "2026-12-10",
         "history_count": 120,
         "ohlcv_history": [
-          {
-            "trade_date": "2026-05-25",
-            "open": "225.00",
-            "high": "236.00",
-            "low": "224.00",
-            "close": "231.50",
-            "change": "9.50",
-            "volume_shares": 10422000
-          },
-          {
-            "trade_date": "2026-05-26",
-            "open": "236.00",
-            "high": "239.50",
-            "low": "227.00",
-            "close": "237.00",
-            "change": "5.50",
-            "volume_shares": 14407436
-          },
-          {
-            "trade_date": "2026-05-27",
-            "open": "242.00",
-            "high": "242.00",
-            "low": "230.50",
-            "close": "233.50",
-            "change": "-3.50",
-            "volume_shares": 12315942
-          },
-          {
-            "trade_date": "2026-05-28",
-            "open": "233.50",
-            "high": "240.50",
-            "low": "228.00",
-            "close": "229.00",
-            "change": "-4.50",
-            "volume_shares": 12607598
-          },
-          {
-            "trade_date": "2026-05-29",
-            "open": "234.00",
-            "high": "236.50",
-            "low": "224.50",
-            "close": "227.50",
-            "change": "-1.50",
-            "volume_shares": 13335409
-          },
-          {
-            "trade_date": "2026-06-01",
-            "open": "230.00",
-            "high": "230.00",
-            "low": "218.00",
-            "close": "219.50",
-            "change": "-8.00",
-            "volume_shares": 13427032
-          },
-          {
-            "trade_date": "2026-06-02",
-            "open": "220.50",
-            "high": "227.00",
-            "low": "213.50",
-            "close": "215.00",
-            "change": "-4.50",
-            "volume_shares": 13068896
-          },
-          {
-            "trade_date": "2026-06-03",
-            "open": "220.50",
-            "high": "234.50",
-            "low": "220.00",
-            "close": "230.00",
-            "change": "15.00",
-            "volume_shares": 15054832
-          },
-          {
-            "trade_date": "2026-06-04",
-            "open": "228.00",
-            "high": "237.00",
-            "low": "227.00",
-            "close": "228.00",
-            "change": "-2.00",
-            "volume_shares": 11694833
-          },
-          {
-            "trade_date": "2026-06-05",
-            "open": "228.00",
-            "high": "228.00",
-            "low": "219.00",
-            "close": "223.00",
-            "change": "-5.00",
-            "volume_shares": 8807182
-          },
-          {
-            "trade_date": "2026-06-08",
-            "open": "201.00",
-            "high": "205.50",
-            "low": "201.00",
-            "close": "201.00",
-            "change": "-22.00",
-            "volume_shares": 11533410
-          },
-          {
-            "trade_date": "2026-06-09",
-            "open": "203.50",
-            "high": "210.50",
-            "low": "200.00",
-            "close": "208.50",
-            "change": "7.50",
-            "volume_shares": 8090744
-          },
-          {
-            "trade_date": "2026-06-10",
-            "open": "206.00",
-            "high": "218.00",
-            "low": "203.50",
-            "close": "203.50",
-            "change": "-5.00",
-            "volume_shares": 7985179
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "203.50",
-            "high": "208.00",
-            "low": "195.50",
-            "close": "205.50",
-            "change": "2.00",
-            "volume_shares": 5998458
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "215.00",
-            "high": "224.00",
-            "low": "214.00",
-            "close": "221.50",
-            "change": "16.00",
-            "volume_shares": 9227154
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "224.00",
-            "high": "227.50",
-            "low": "221.00",
-            "close": "222.00",
-            "change": "0.50",
-            "volume_shares": 6718746
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "224.00",
-            "high": "224.50",
-            "low": "214.00",
-            "close": "214.00",
-            "change": "-8.00",
-            "volume_shares": 6669072
-          },
           {
             "trade_date": "2026-06-17",
             "open": "212.00",
@@ -6942,6 +4562,42 @@
             "volume_shares": 4612622
           },
           {
+            "trade_date": "2026-08-26",
+            "open": "200.50",
+            "high": "205.00",
+            "low": "199.00",
+            "close": "204.00",
+            "change": "5.50",
+            "volume_shares": 4184178
+          },
+          {
+            "trade_date": "2026-08-27",
+            "open": "206.00",
+            "high": "206.50",
+            "low": "201.50",
+            "close": "204.00",
+            "change": "0.00",
+            "volume_shares": 5342688
+          },
+          {
+            "trade_date": "2026-08-28",
+            "open": "206.00",
+            "high": "222.50",
+            "low": "206.00",
+            "close": "219.00",
+            "change": "15.00",
+            "volume_shares": 13534794
+          },
+          {
+            "trade_date": "2026-08-31",
+            "open": "212.50",
+            "high": "214.50",
+            "low": "202.00",
+            "close": "208.50",
+            "change": "-10.50",
+            "volume_shares": 12187479
+          },
+          {
             "trade_date": "2026-09-01",
             "open": "211.00",
             "high": "225.00",
@@ -7003,6 +4659,123 @@
             "close": "213.00",
             "change": "4.00",
             "volume_shares": 5082628
+          },
+          {
+            "trade_date": "2026-09-10",
+            "open": "215.00",
+            "high": "225.00",
+            "low": "213.50",
+            "close": "217.00",
+            "change": "4.00",
+            "volume_shares": 18438387
+          },
+          {
+            "trade_date": "2026-09-11",
+            "open": "212.00",
+            "high": "213.00",
+            "low": "209.50",
+            "close": "211.50",
+            "change": "-5.50",
+            "volume_shares": 4963308
+          },
+          {
+            "trade_date": "2026-09-14",
+            "open": "206.00",
+            "high": "213.00",
+            "low": "204.00",
+            "close": "210.00",
+            "change": "-1.50",
+            "volume_shares": 3119037
+          },
+          {
+            "trade_date": "2026-09-15",
+            "open": "210.00",
+            "high": "214.50",
+            "low": "207.50",
+            "close": "207.50",
+            "change": "-2.50",
+            "volume_shares": 2791002
+          },
+          {
+            "trade_date": "2026-09-16",
+            "open": "209.50",
+            "high": "212.50",
+            "low": "208.00",
+            "close": "210.00",
+            "change": "2.50",
+            "volume_shares": 3109254
+          },
+          {
+            "trade_date": "2026-09-17",
+            "open": "215.50",
+            "high": "226.00",
+            "low": "215.00",
+            "close": "222.50",
+            "change": "12.50",
+            "volume_shares": 19035481
+          },
+          {
+            "trade_date": "2026-09-18",
+            "open": "231.00",
+            "high": "244.50",
+            "low": "227.50",
+            "close": "244.50",
+            "change": "22.00",
+            "volume_shares": 36727856
+          },
+          {
+            "trade_date": "2026-09-21",
+            "open": "248.50",
+            "high": "258.50",
+            "low": "242.50",
+            "close": "250.50",
+            "change": "6.00",
+            "volume_shares": 28056800
+          },
+          {
+            "trade_date": "2026-09-22",
+            "open": "257.00",
+            "high": "263.00",
+            "low": "248.50",
+            "close": "249.00",
+            "change": "-1.50",
+            "volume_shares": 20208841
+          },
+          {
+            "trade_date": "2026-09-23",
+            "open": "250.50",
+            "high": "252.00",
+            "low": "238.00",
+            "close": "247.00",
+            "change": "-2.00",
+            "volume_shares": 15500184
+          },
+          {
+            "trade_date": "2026-09-24",
+            "open": "246.00",
+            "high": "250.50",
+            "low": "236.50",
+            "close": "243.00",
+            "change": "-4.00",
+            "volume_shares": 11563776
+          },
+          {
+            "trade_date": "2026-09-29",
+            "open": "239.50",
+            "high": "241.50",
+            "low": "235.00",
+            "close": "236.50",
+            "change": "-6.50",
+            "volume_shares": 6304390
+          },
+          {
+            "trade_date": "2026-09-30",
+            "open": "239.00",
+            "high": "260.00",
+            "low": "238.50",
+            "close": "254.00",
+            "change": "17.50",
+            "volume_shares": 21848796
           },
           {
             "trade_date": "2026-10-01",
@@ -7447,231 +5220,6 @@
         "trade_date": "2026-12-10",
         "history_count": 120,
         "ohlcv_history": [
-          {
-            "trade_date": "2026-05-13",
-            "open": "182.00",
-            "high": "182.50",
-            "low": "178.50",
-            "close": "182.00",
-            "change": "-1.00",
-            "volume_shares": 3615782
-          },
-          {
-            "trade_date": "2026-05-14",
-            "open": "184.50",
-            "high": "188.50",
-            "low": "183.00",
-            "close": "183.50",
-            "change": "1.50",
-            "volume_shares": 4923226
-          },
-          {
-            "trade_date": "2026-05-15",
-            "open": "185.50",
-            "high": "186.50",
-            "low": "176.50",
-            "close": "177.00",
-            "change": "-6.50",
-            "volume_shares": 5752770
-          },
-          {
-            "trade_date": "2026-05-18",
-            "open": "176.00",
-            "high": "185.00",
-            "low": "174.50",
-            "close": "185.00",
-            "change": "8.00",
-            "volume_shares": 5745628
-          },
-          {
-            "trade_date": "2026-05-19",
-            "open": "185.00",
-            "high": "188.50",
-            "low": "180.50",
-            "close": "181.00",
-            "change": "-4.00",
-            "volume_shares": 4045782
-          },
-          {
-            "trade_date": "2026-05-20",
-            "open": "182.00",
-            "high": "188.50",
-            "low": "181.00",
-            "close": "187.50",
-            "change": "6.50",
-            "volume_shares": 6529276
-          },
-          {
-            "trade_date": "2026-05-21",
-            "open": "193.00",
-            "high": "206.00",
-            "low": "188.50",
-            "close": "206.00",
-            "change": "18.50",
-            "volume_shares": 21336993
-          },
-          {
-            "trade_date": "2026-05-22",
-            "open": "217.00",
-            "high": "226.50",
-            "low": "217.00",
-            "close": "226.50",
-            "change": "20.50",
-            "volume_shares": 8498194
-          },
-          {
-            "trade_date": "2026-05-25",
-            "open": "234.00",
-            "high": "249.00",
-            "low": "227.50",
-            "close": "243.50",
-            "change": "17.00",
-            "volume_shares": 31053483
-          },
-          {
-            "trade_date": "2026-05-26",
-            "open": "247.50",
-            "high": "260.50",
-            "low": "242.50",
-            "close": "260.50",
-            "change": "17.00",
-            "volume_shares": 24724716
-          },
-          {
-            "trade_date": "2026-05-27",
-            "open": "262.00",
-            "high": "268.50",
-            "low": "247.50",
-            "close": "254.50",
-            "change": "-6.00",
-            "volume_shares": 17972095
-          },
-          {
-            "trade_date": "2026-05-28",
-            "open": "252.50",
-            "high": "256.00",
-            "low": "243.50",
-            "close": "244.50",
-            "change": "-10.00",
-            "volume_shares": 5491586
-          },
-          {
-            "trade_date": "2026-05-29",
-            "open": "250.00",
-            "high": "250.50",
-            "low": "244.50",
-            "close": "247.00",
-            "change": "2.50",
-            "volume_shares": 2842670
-          },
-          {
-            "trade_date": "2026-06-01",
-            "open": "252.00",
-            "high": "252.00",
-            "low": "245.00",
-            "close": "247.50",
-            "change": "0.50",
-            "volume_shares": 2612029
-          },
-          {
-            "trade_date": "2026-06-02",
-            "open": "251.50",
-            "high": "253.50",
-            "low": "240.00",
-            "close": "249.50",
-            "change": "2.00",
-            "volume_shares": 3641722
-          },
-          {
-            "trade_date": "2026-06-03",
-            "open": "253.00",
-            "high": "253.00",
-            "low": "247.50",
-            "close": "250.00",
-            "change": "0.50",
-            "volume_shares": 1916071
-          },
-          {
-            "trade_date": "2026-06-04",
-            "open": "249.50",
-            "high": "249.50",
-            "low": "242.00",
-            "close": "243.50",
-            "change": "-6.50",
-            "volume_shares": 1991998
-          },
-          {
-            "trade_date": "2026-06-05",
-            "open": "248.00",
-            "high": "248.00",
-            "low": "226.50",
-            "close": "236.50",
-            "change": "-7.00",
-            "volume_shares": 2111406
-          },
-          {
-            "trade_date": "2026-06-08",
-            "open": "213.00",
-            "high": "221.50",
-            "low": "213.00",
-            "close": "218.50",
-            "change": "-18.00",
-            "volume_shares": 2518717
-          },
-          {
-            "trade_date": "2026-06-09",
-            "open": "230.00",
-            "high": "240.00",
-            "low": "223.00",
-            "close": "240.00",
-            "change": "21.50",
-            "volume_shares": 2121395
-          },
-          {
-            "trade_date": "2026-06-10",
-            "open": "235.00",
-            "high": "244.00",
-            "low": "225.00",
-            "close": "225.00",
-            "change": "0.00",
-            "volume_shares": 3044965
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "224.50",
-            "high": "234.00",
-            "low": "206.50",
-            "close": "217.00",
-            "change": "-8.00",
-            "volume_shares": 7830732
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "238.50",
-            "high": "238.50",
-            "low": "237.00",
-            "close": "238.50",
-            "change": "21.50",
-            "volume_shares": 5785024
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "255.00",
-            "high": "255.00",
-            "low": "240.50",
-            "close": "244.00",
-            "change": "5.50",
-            "volume_shares": 13644294
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "248.50",
-            "high": "248.50",
-            "low": "224.50",
-            "close": "224.50",
-            "change": "-19.50",
-            "volume_shares": 9182915
-          },
           {
             "trade_date": "2026-06-17",
             "open": "223.00",
@@ -8213,6 +5761,114 @@
             "volume_shares": 5262279
           },
           {
+            "trade_date": "2026-09-11",
+            "open": "222.00",
+            "high": "226.00",
+            "low": "219.00",
+            "close": "220.00",
+            "change": "-7.00",
+            "volume_shares": 2287072
+          },
+          {
+            "trade_date": "2026-09-14",
+            "open": "216.00",
+            "high": "223.00",
+            "low": "214.00",
+            "close": "220.00",
+            "change": "0.00",
+            "volume_shares": 2105262
+          },
+          {
+            "trade_date": "2026-09-15",
+            "open": "218.50",
+            "high": "234.00",
+            "low": "218.50",
+            "close": "221.00",
+            "change": "1.00",
+            "volume_shares": 6201502
+          },
+          {
+            "trade_date": "2026-09-16",
+            "open": "224.50",
+            "high": "228.00",
+            "low": "221.00",
+            "close": "228.00",
+            "change": "7.00",
+            "volume_shares": 2718739
+          },
+          {
+            "trade_date": "2026-09-17",
+            "open": "231.00",
+            "high": "234.00",
+            "low": "225.00",
+            "close": "225.00",
+            "change": "-3.00",
+            "volume_shares": 4871036
+          },
+          {
+            "trade_date": "2026-09-18",
+            "open": "229.50",
+            "high": "231.00",
+            "low": "225.00",
+            "close": "229.50",
+            "change": "4.50",
+            "volume_shares": 3398861
+          },
+          {
+            "trade_date": "2026-09-21",
+            "open": "232.00",
+            "high": "234.00",
+            "low": "229.50",
+            "close": "230.00",
+            "change": "0.50",
+            "volume_shares": 2285410
+          },
+          {
+            "trade_date": "2026-09-22",
+            "open": "233.00",
+            "high": "234.00",
+            "low": "228.00",
+            "close": "228.00",
+            "change": "-2.00",
+            "volume_shares": 2773016
+          },
+          {
+            "trade_date": "2026-09-23",
+            "open": "230.00",
+            "high": "231.00",
+            "low": "226.00",
+            "close": "228.50",
+            "change": "0.50",
+            "volume_shares": 1750141
+          },
+          {
+            "trade_date": "2026-09-24",
+            "open": "226.50",
+            "high": "230.50",
+            "low": "226.50",
+            "close": "229.00",
+            "change": "0.50",
+            "volume_shares": 1826003
+          },
+          {
+            "trade_date": "2026-09-29",
+            "open": "227.00",
+            "high": "229.50",
+            "low": "226.00",
+            "close": "227.00",
+            "change": "-2.00",
+            "volume_shares": 1230881
+          },
+          {
+            "trade_date": "2026-09-30",
+            "open": "228.00",
+            "high": "231.50",
+            "low": "226.50",
+            "close": "226.50",
+            "change": "-0.50",
+            "volume_shares": 2695749
+          },
+          {
             "trade_date": "2026-10-01",
             "open": "226.00",
             "high": "232.00",
@@ -8265,6 +5921,123 @@
             "close": "245.50",
             "change": "4.00",
             "volume_shares": 3623906
+          },
+          {
+            "trade_date": "2026-10-12",
+            "open": "242.00",
+            "high": "250.00",
+            "low": "242.00",
+            "close": "247.50",
+            "change": "2.00",
+            "volume_shares": 4462302
+          },
+          {
+            "trade_date": "2026-10-13",
+            "open": "244.50",
+            "high": "245.00",
+            "low": "233.50",
+            "close": "240.00",
+            "change": "-7.50",
+            "volume_shares": 6406604
+          },
+          {
+            "trade_date": "2026-10-14",
+            "open": "242.00",
+            "high": "244.50",
+            "low": "238.00",
+            "close": "242.00",
+            "change": "2.00",
+            "volume_shares": 3398006
+          },
+          {
+            "trade_date": "2026-10-15",
+            "open": "234.00",
+            "high": "238.00",
+            "low": "227.00",
+            "close": "229.00",
+            "change": "-13.00",
+            "volume_shares": 2466895
+          },
+          {
+            "trade_date": "2026-10-16",
+            "open": "229.50",
+            "high": "236.50",
+            "low": "228.00",
+            "close": "229.00",
+            "change": "0.00",
+            "volume_shares": 2290625
+          },
+          {
+            "trade_date": "2026-10-19",
+            "open": "224.00",
+            "high": "228.00",
+            "low": "219.00",
+            "close": "225.50",
+            "change": "-3.50",
+            "volume_shares": 2078865
+          },
+          {
+            "trade_date": "2026-10-20",
+            "open": "224.00",
+            "high": "229.50",
+            "low": "218.00",
+            "close": "219.00",
+            "change": "-6.50",
+            "volume_shares": 1437729
+          },
+          {
+            "trade_date": "2026-10-21",
+            "open": "224.50",
+            "high": "237.00",
+            "low": "224.50",
+            "close": "232.00",
+            "change": "13.00",
+            "volume_shares": 3482076
+          },
+          {
+            "trade_date": "2026-10-22",
+            "open": "233.00",
+            "high": "235.00",
+            "low": "213.00",
+            "close": "215.00",
+            "change": "-17.00",
+            "volume_shares": 2510657
+          },
+          {
+            "trade_date": "2026-10-27",
+            "open": "218.50",
+            "high": "219.00",
+            "low": "205.00",
+            "close": "207.50",
+            "change": "-7.50",
+            "volume_shares": 2033638
+          },
+          {
+            "trade_date": "2026-10-28",
+            "open": "215.00",
+            "high": "216.00",
+            "low": "212.50",
+            "close": "214.50",
+            "change": "7.00",
+            "volume_shares": 995321
+          },
+          {
+            "trade_date": "2026-10-29",
+            "open": "215.00",
+            "high": "215.00",
+            "low": "201.00",
+            "close": "206.00",
+            "change": "-8.50",
+            "volume_shares": 1775137
+          },
+          {
+            "trade_date": "2026-10-30",
+            "open": "201.50",
+            "high": "205.50",
+            "low": "194.50",
+            "close": "197.00",
+            "change": "-9.00",
+            "volume_shares": 3420070
           },
           {
             "trade_date": "2026-11-02",
@@ -8538,60 +6311,6 @@
         "trade_date": "2026-12-10",
         "history_count": 120,
         "ohlcv_history": [
-          {
-            "trade_date": "2026-06-09",
-            "open": "288.50",
-            "high": "290.00",
-            "low": "280.50",
-            "close": "286.50",
-            "change": "13.00",
-            "volume_shares": 15941443
-          },
-          {
-            "trade_date": "2026-06-10",
-            "open": "280.00",
-            "high": "295.00",
-            "low": "269.00",
-            "close": "270.00",
-            "change": "-16.50",
-            "volume_shares": 16489267
-          },
-          {
-            "trade_date": "2026-06-11",
-            "open": "271.00",
-            "high": "286.00",
-            "low": "264.50",
-            "close": "272.50",
-            "change": "2.50",
-            "volume_shares": 17629497
-          },
-          {
-            "trade_date": "2026-06-12",
-            "open": "291.00",
-            "high": "296.00",
-            "low": "269.00",
-            "close": "270.00",
-            "change": "-2.50",
-            "volume_shares": 24730157
-          },
-          {
-            "trade_date": "2026-06-15",
-            "open": "277.50",
-            "high": "280.50",
-            "low": "264.50",
-            "close": "274.50",
-            "change": "4.50",
-            "volume_shares": 18980668
-          },
-          {
-            "trade_date": "2026-06-16",
-            "open": "279.50",
-            "high": "281.00",
-            "low": "265.50",
-            "close": "265.50",
-            "change": "-9.00",
-            "volume_shares": 19542693
-          },
           {
             "trade_date": "2026-06-17",
             "open": "263.00",
@@ -9358,6 +7077,60 @@
             "volume_shares": 8671584
           },
           {
+            "trade_date": "2026-10-21",
+            "open": "262.00",
+            "high": "266.00",
+            "low": "243.50",
+            "close": "246.50",
+            "change": "-1.00",
+            "volume_shares": 16188423
+          },
+          {
+            "trade_date": "2026-10-22",
+            "open": "248.00",
+            "high": "250.50",
+            "low": "229.50",
+            "close": "230.00",
+            "change": "-16.50",
+            "volume_shares": 9394568
+          },
+          {
+            "trade_date": "2026-10-27",
+            "open": "231.50",
+            "high": "234.00",
+            "low": "223.50",
+            "close": "228.00",
+            "change": "-2.00",
+            "volume_shares": 6985253
+          },
+          {
+            "trade_date": "2026-10-28",
+            "open": "230.50",
+            "high": "240.00",
+            "low": "230.50",
+            "close": "236.50",
+            "change": "8.50",
+            "volume_shares": 4105645
+          },
+          {
+            "trade_date": "2026-10-29",
+            "open": "236.00",
+            "high": "236.50",
+            "low": "226.50",
+            "close": "227.50",
+            "change": "-9.00",
+            "volume_shares": 3566476
+          },
+          {
+            "trade_date": "2026-10-30",
+            "open": "220.00",
+            "high": "220.00",
+            "low": "211.00",
+            "close": "213.00",
+            "change": "-14.50",
+            "volume_shares": 5240470
+          },
+          {
             "trade_date": "2026-11-02",
             "open": "209.00",
             "high": "223.00",
@@ -9657,7 +7430,7 @@
           {
             "trade_date": "2026-12-01",
             "foreign_net_shares": 5430490,
-            "sitc_net_shares": 1871019,
+            "sitc_net_shares": 1623019,
             "missing": false,
             "source_url": "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026%2F12%2F01"
           },
@@ -9671,7 +7444,7 @@
           {
             "trade_date": "2026-12-03",
             "foreign_net_shares": -1409228,
-            "sitc_net_shares": 2711000,
+            "sitc_net_shares": 2339000,
             "missing": false,
             "source_url": "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026%2F12%2F03"
           },
@@ -9685,7 +7458,7 @@
           {
             "trade_date": "2026-12-07",
             "foreign_net_shares": -1132133,
-            "sitc_net_shares": -1206000,
+            "sitc_net_shares": -1584000,
             "missing": false,
             "source_url": "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&sect=EW&date=2026%2F12%2F07"
           },
@@ -9887,21 +7660,21 @@
           {
             "trade_date": "2026-11-30",
             "foreign_net_shares": 16542,
-            "sitc_net_shares": 436000,
+            "sitc_net_shares": 369000,
             "missing": false,
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261130&selectType=ALLBUT0999"
           },
           {
             "trade_date": "2026-12-01",
             "foreign_net_shares": -845102,
-            "sitc_net_shares": 1567000,
+            "sitc_net_shares": 1302000,
             "missing": false,
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261201&selectType=ALLBUT0999"
           },
           {
             "trade_date": "2026-12-02",
             "foreign_net_shares": -3466720,
-            "sitc_net_shares": 2590000,
+            "sitc_net_shares": 2599000,
             "missing": false,
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261202&selectType=ALLBUT0999"
           },
@@ -10252,7 +8025,7 @@
           {
             "trade_date": "2026-12-09",
             "foreign_net_shares": -533483,
-            "sitc_net_shares": -65000,
+            "sitc_net_shares": 32000,
             "missing": false,
             "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261209&selectType=ALLBUT0999"
           },
