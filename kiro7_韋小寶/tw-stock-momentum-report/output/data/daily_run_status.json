@@ -1,6 +1,6 @@
 {
-  "status": "completed",
-  "completed_at": "2026-12-22T17:27:53.053006+00:00",
+  "status": "publish_pending",
+  "screen_completed_at": "2026-12-23T09:42:24.230044+00:00",
   "attempts_used": 1,
-  "log_path": "output/logs/daily_20261222T172321Z.log"
+  "log_path": "output/logs/daily_20261223T093104Z.log"
 }
